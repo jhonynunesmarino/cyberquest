@@ -22,6 +22,15 @@
 - [x] XP e conquistas de laboratório com recompensas únicas.
 - [x] Testes automatizados dos laboratórios e cache offline atualizado.
 
+## Entregue — complementos v1.4.0
+- [x] Validação de importação dos campos de laboratório: tipos, limites, IDs conhecidos, coerência de XP e conquistas, mantendo compatibilidade com backups anteriores.
+- [x] Corrigida a tela de missão concluída para não exibir objetivo indefinido.
+- [x] Conquistas com descrições, barras e progresso numérico.
+- [x] Auditoria estática de teclado, foco, ARIA, contraste da paleta escura e redução de movimento.
+- [x] Evitada reconstrução da trilha a cada resposta; inicialização lazy dos laboratórios preservada.
+- [x] Mais três missões de terminal (seis no total) e dois cenários OWASP defensivos (cinco no total).
+- [x] Testes automatizados de validação de importação, conquistas, acessibilidade, renderização e novos cenários.
+
 ## Próxima etapa — qualidade educacional
 - [ ] Revisão técnica por profissionais de segurança e educadores.
 - [ ] Ampliar exercícios com banco de questões revisado, rubricas e explicações contextualizadas.
