@@ -1,5 +1,19 @@
 # Roadmap CyberQuest
 
+## Candidato — v2.2.0-beta
+- [x] Kit beta com roteiros por aparelho/navegador, checklist local, relato de bug e página de status informativa.
+- [x] Unidades de segurança mobile Android/iOS e privacidade avançada.
+- [x] Prova simulada cronometrada com resultado por área e aviso de não certificação.
+- [x] Meta semanal configurável e lembrete local opcional limitado ao app aberto.
+- [x] Revisão editorial dos textos novos e testes automatizados da versão.
+- [ ] Executar roteiros em aparelhos Android físicos e registrar modelo/versão/navegador.
+- [ ] Executar roteiros em iPhone/iPad reais, Safari e tecnologias assistivas.
+- [ ] Validar lembrete em primeiro plano, prova em suspensão/retorno e exportações nos navegadores-alvo.
+- [ ] Medir Lighthouse/Core Web Vitals e consumo em aparelhos de entrada.
+- [ ] Aprovação do Muse antes de promover beta a estável.
+
+# Roadmap CyberQuest
+
 ## Candidato — v2.1.0
 - [x] Migrar renderização dinâmica para APIs DOM seguras e adicionar regressões anti-XSS.
 - [x] Expandir currículo com Segurança em APIs e Forense Digital Básica Simulada.
