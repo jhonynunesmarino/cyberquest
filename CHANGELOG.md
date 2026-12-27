@@ -1,3 +1,9 @@
+## 2.7.0-beta — 2026-12-27
+- Plano personalizável de 90 dias para quatro trilhas (SOC, AppSec, Cloud e GRC), com data inicial e carga semanal configurável.
+- Simulados locais por cinco áreas (SOC, AppSec, Cloud, GRC e Redes), com pontuação e histórico de até 100 tentativas no dispositivo.
+- Lista de comunidades públicas e roteiro transparente de abordagem; nenhum contato é enviado e nenhuma parceria é presumida.
+- Dados do plano e histórico permanecem locais; revisão de conteúdo e testes de acessibilidade em dispositivos reais continuam pendentes.
+
 ## 2.6.0-beta — 2026-12-27
 - Novo centro local de threat hunting com três casos fictícios de identidade, nuvem e endpoint; hipóteses contextualizadas, evidências e triagem defensiva.
 - Unidade interativa avançada de APIs com cenários de autorização por objeto (BOLA), atribuição em massa, abuso de recuperação/rate limiting e privacidade de logs.
