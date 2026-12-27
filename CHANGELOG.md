@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.0-rc.1 — 2026-12-27
+- Revisão de segurança da importação JSON: limite de 1 MiB, limites de profundidade/nós/tamanho de string e bloqueio de chaves de protótipo e padrões HTML/script.
+- CSP inicial por meta tag, script-src self, bloqueio de objetos, restrições de base/formulários/conexões e política de referrer.
+- Auditoria automatizada ampliada de acessibilidade, com foco em landmarks, nomes acessíveis, foco, movimento reduzido e contraste.
+- Página de novidades, checklist final, release notes e pacote editorial Play Store.
+- Fontes HTML/SVG de mockups conceituais para screenshots; não substituem capturas reais.
+- Plano de monetização com cenários ilustrativos, hipóteses e custos. Sem anúncios, Billing ou Premium ativos.
+- Candidato técnico; pentest externo, testes reais e revisão manual de acessibilidade permanecem pendentes.
+
+
 ## 1.9.0 — 2026-12-27 (beta)
 - Versão beta no rodapé e workflow de publicação contínua do GitHub Pages para pushes em main, condicionado à configuração Pages → GitHub Actions.
 - Cartão de progresso PNG gerado no navegador via Canvas, sem upload; compartilhamento nativo e download alternativo.
