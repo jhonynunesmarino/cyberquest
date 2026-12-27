@@ -1,21 +1,24 @@
 # Roadmap CyberQuest
 
-## Entregue — v1.6.0
-- [x] Landing demonstrativa Grátis/Premium, FAQ e preços experimentais.
-- [x] Política de Privacidade e Termos em português, com campos do controlador.
-- [x] Ficha Play Store: metadados, descrição, palavras-chave, capturas e ícone.
-- [x] AdMob placeholder sem SDK/IDs/anúncios reais e limites conservadores.
-- [x] Quatro cenários avançados fictícios de resposta a incidentes.
-- [x] Auditoria estrutural automatizada do banco de perguntas e cache PWA atualizados.\n- [ ] Revisão pedagógica e factual independente por especialistas.
+## Entregue — v1.7.0
+- [x] Cinco lições para segurança social, golpes PIX/bancários, trabalho remoto, backup/recuperação e deepfakes defensivos.
+- [x] Missões diárias e semanais com recompensas únicas e anti-farm.
+- [x] Desafio cronometrado opcional sem penalidade na trilha principal.
+- [x] Mascote original com dicas contextuais e celebrações.
+- [x] Preparação TWA documentada e exemplo de assetlinks sem fingerprints reais.
+- [x] Testes, compatibilidade e cache PWA atualizados.
 
-## Antes do lançamento
-- [ ] Preencher dados do controlador e contato nas páginas legais.
-- [ ] Revisão jurídica LGPD/CDC e público-alvo.
-- [ ] Pesquisa com usuários para validar preço e disposição a pagar.
-- [ ] Google Play Billing com validação confiável antes de cobrar.
-- [ ] AdMob após consentimento, Data safety, política atualizada e testes.
-- [ ] Escolher TWA/Capacitor, assinatura, assetlinks e gerar AAB.
-- [ ] Testes Android físico, navegadores reais, leitores de tela e teste fechado.
-- [ ] Revisão independente do currículo e auditoria WCAG 2.2 AA.
+## Antes de empacotar para Android
+- [ ] Definir package ID definitivo e origem HTTPS final.
+- [ ] Criar/guardar keystore sob controle do proprietário; nunca commitar chaves.
+- [ ] Substituir o exemplo de assetlinks pelo fingerprint SHA-256 real do certificado de assinatura.
+- [ ] Executar Bubblewrap ou PWABuilder, gerar AAB e validar assinatura.
+- [ ] Testar instalação, navegação, offline, rotação, voltar, teclado e acessibilidade em aparelhos reais.
+- [ ] Configurar Play App Signing, Data safety, classificação etária e teste fechado.
 
-Não prometer aprovação da loja, certificação profissional ou recursos não implementados.
+## Próximas melhorias
+- [ ] Revisão pedagógica e factual independente.
+- [ ] Testes de retenção com usuários e equilíbrio de recompensas.
+- [ ] Avaliação de acessibilidade com leitores de tela reais.
+
+Nenhuma chave foi gerada, AAB produzido ou publicação Android realizada.
