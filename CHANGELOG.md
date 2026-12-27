@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.9.0 — 2026-12-27 (beta)
+- Versão beta exibida no rodapé; workflow de publicação contínua do GitHub Pages adicionado para pushes em main, condicionado à configuração Pages → GitHub Actions.
+- Cartão de progresso PNG gerado no navegador via Canvas, sem upload; compartilhamento nativo quando suportado e download alternativo.
+- Link de convite público com parâmetro informativo, sem rastreamento, afiliados ou recompensas por indicação.
+- Indicador online/offline; recursos estáticos pré-cacheados e fila inteligente usa revisões vencidas e erros recentes existentes.
+- Reforço de foco visível e auditoria automatizada de contraste WCAG para cores principais e secundárias.
+- Textos de divulgação para Instagram, TikTok, YouTube e roteiro de vídeo em docs/marketing/.
+- Limitação: deploy real depende da configuração GitHub Pages em Settings; validação final após merge.
+
+
 ## 1.7.0 — implementação funcional publicada; validação pendente
 - Central de revisão inteligente combina itens SRS vencidos e exercícios de lições com erros recentes, deduplica a fila e respeita meta local de 5/10/20 itens.
 - Sessão curta apresenta resumo de acertos/itens e concede até 5 XP uma única vez por dia.
