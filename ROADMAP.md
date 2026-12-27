@@ -14,6 +14,14 @@
 - [x] Backup JSON validado e migração compatível com progresso v1.1.
 - [x] Melhorias de acessibilidade, foco visível, aria-live e redução de movimento.
 
+## Entregue — v1.3.0
+- [x] Terminal Linux fictício com pwd, ls, cd, cat, grep, chmod, whoami e history.
+- [x] Missões guiadas com objetivos verificados pelo resultado do comando.
+- [x] Investigação de incidentes com linha do tempo e decisões justificadas.
+- [x] Desafios OWASP conceituais com identificação de falha e correção segura.
+- [x] XP e conquistas de laboratório com recompensas únicas.
+- [x] Testes automatizados dos laboratórios e cache offline atualizado.
+
 ## Próxima etapa — qualidade educacional
 - [ ] Revisão técnica por profissionais de segurança e educadores.
 - [ ] Ampliar exercícios com banco de questões revisado, rubricas e explicações contextualizadas.
