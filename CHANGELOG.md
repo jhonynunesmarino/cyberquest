@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.7.0 — implementação funcional publicada; validação pendente
+- Central de revisão inteligente combina itens SRS vencidos e exercícios de lições com erros recentes, deduplica a fila e respeita meta local de 5/10/20 itens.
+- Sessão curta apresenta resumo de acertos/itens e concede até 5 XP uma única vez por dia.
+- Validação de importação inclui meta, data e resumo de revisão.
+- Dois modelos de exercícios gerados foram revisados (completar e ordenar), alterando 100 definições geradas em 50 lições; explicações pedagógicas permanecem obrigatórias.
+- Cobertura automatizada adicionada; `npm test` ainda precisa ser executado no clone antes da aprovação final. Versão mantida como parcial até essa confirmação.
+
 ## 1.8.0 — 2026-12-27 (beta)
 - Onboarding inicial com meta diária, nível autodeclarado e tour curto; escolhas não apagam progresso nem concedem XP.
 - Meta diária configurável (10/20/30 XP), com indicador sincronizado e compatibilidade com progresso legado.
