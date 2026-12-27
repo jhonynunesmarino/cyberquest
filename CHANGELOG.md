@@ -6,6 +6,7 @@
 - Relatório local de evolução com XP, lições, laboratórios, trilhas, competências e recomendações; prévia e exportação JSON.
 - Interface responsiva, estados acessíveis, sem backend ou comparação fictícia entre alunos.
 - Engine `v15.js` e cache PWA versionado para uso offline.
+- Suíte automatizada ampliada para 43 casos; cobre compatibilidade v1.3/v1.4, correção de temporadas e novos módulos v1.5.
 
 
 ## 1.4.0 — 2026-12-27
