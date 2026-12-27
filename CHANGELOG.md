@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0 — 2026-12-27
+- Repetição espaçada por exercício: acertos ampliam intervalos (1, 3, 7, 14, 30 e 60 dias); erros antecipam a revisão para 10 minutos.
+- Migração transparente do estado v1.1 para esquema v2, preservando XP, gemas, vidas, sequência e lições concluídas.
+- Exportação/importação de progresso JSON com validação de campos, IDs e fila de revisão.
+- Três cenários simulados adicionais: QR phishing, correlação de autenticação/logs e suspeita de exfiltração.
+- Testes automatizados Node.js em `tests/` para currículo, vencibilidade, recompensas, desbloqueio, SRS e importação.
+- Foco visível, mensagens aria-live, controles de backup acessíveis, redução de movimento e cache offline atualizado.
+
+
 ## 1.1.0 — 2026-12-27
 - Corrigido o currículo: quatro exercícios coerentes por lição, com respostas e explicações explícitas.
 - Opções e etapas são embaralhadas; verdadeiro/falso usa respostas literais e preencher aceita conceito-chave.
