@@ -6,7 +6,11 @@
 - Relatório local de evolução com XP, lições, laboratórios, trilhas, competências e recomendações; prévia e exportação JSON.
 - Interface responsiva, estados acessíveis, sem backend ou comparação fictícia entre alunos.
 - Engine `v15.js` e cache PWA versionado para uso offline.
-- Suíte automatizada ampliada para 43 casos; cobre compatibilidade v1.3/v1.4, correção de temporadas e novos módulos v1.5.
+- Correção de temporada: cálculo trimestral usa calendário UTC, independente do fuso local; recompensa permanece única por atividade e trimestre.
+- Normalização do progresso v1.5 por IDs/etapas conhecidos; respostas e níveis de competência são recalculados a partir das escolhas registradas.
+- Relatório ampliado com progresso individual de cada trilha e recomendações por competência.
+- Barras de competência com semântica ARIA e respostas selecionadas anunciadas por leitores de tela.
+- Testes automatizados para fronteiras trimestrais em `America/Sao_Paulo` e `Pacific/Honolulu`, normalização de progresso e relatório.
 
 
 ## 1.4.0 — 2026-12-27

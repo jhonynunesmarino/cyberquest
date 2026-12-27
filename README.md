@@ -36,6 +36,9 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 - Academia v1.5: trilhas avançadas de SOC, web, redes e Linux; avaliação de competência por área; relatório de evolução exportável em JSON.
 - Avaliações e relatórios são locais, sem backend, sincronização ou ranking externo.
 
+## Estabilidade de temporadas
+As temporadas trimestrais usam calendário UTC para que as fronteiras sejam iguais em fusos diferentes; recompensas permanecem únicas por atividade e temporada.
+
 ## Testes automatizados
 Execute `npm test` com Node.js (sem dependências externas). A suíte contém 43 testes cobrindo trilha, laboratórios v1.3, academia v1.4, auditorias de qualidade e módulos v1.5.
 
