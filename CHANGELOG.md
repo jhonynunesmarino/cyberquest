@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.0 — 2026-12-27
+- Validação rigorosa de importação dos campos de laboratório: tipos, limites, IDs conhecidos, coerência de XP e conquistas; compatibilidade com backups antigos.
+- Corrigido estado de missão concluída para não exibir objetivo `undefined`.
+- Conquistas expandidas com descrições, barra e progresso numérico.
+- Melhorias de teclado e acessibilidade: retorno/armadilha de foco no diálogo, Escape, estados aria de navegação/abas e foco visível.
+- Evitada reconstrução da trilha a cada resposta; inicialização lazy dos laboratórios preservada.
+- Mais três missões de terminal e dois casos OWASP defensivos; cache offline v1.4.
+- Testes automatizados para validação, conquistas, acessibilidade, renderização e cenários.
+
+
 ## 1.3.0 — 2026-12-27
 - Terminal Linux simulado em sistema de arquivos fictício, com lista restrita de comandos e missões guiadas verificáveis.
 - Casos de investigação com linha do tempo, eventos fictícios e decisões explicadas.
