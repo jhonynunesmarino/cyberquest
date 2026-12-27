@@ -1,4 +1,4 @@
-const CACHE='cyberquest-shell-v2.1.0';
+const CACHE='cyberquest-shell-v2.1.0-r1';
 const BASE=new URL('./',self.location.href);
 const ASSETS=['./','./index.html','./styles.css','./app.js','./curriculum.js','./progress.js','./labs.js','./v14.js','./v15.js','./v16.js','./v17.js','./v18.js','./v19.js','./v21-loader.js','./v21.js','./novidades.html','./assets/mascot-guide.svg','./manifest.webmanifest','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png'].map(path=>new URL(path,BASE).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
