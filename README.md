@@ -9,7 +9,7 @@
 ## v2.7.0-beta — carreira e comunidade
 - Plano de 90 dias, simulados por área e diretório de comunidades com abordagem transparente.
 
-# CyberQuest
+## Histórico anterior
 
 ## v2.3.0 — consolidação
 - Catálogo i18n separado: pt-BR ativo, en/es preparados sem tradução automática.
