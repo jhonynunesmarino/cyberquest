@@ -8,7 +8,7 @@
 - Não contar com receita antes de existir aprovação, SDK, consentimento, faturamento, suporte e conformidade.
 
 ## Premissas do modelo
-Cenários mensais ilustrativos, não previsão:
+Cenários mensais ilustrativos; isto não é uma previsão:
 - eCPM representa receita estimada por mil impressões efetivamente servidas, não por usuário.
 - Impressões servidas = usuários ativos gratuitos × impressões potenciais por dia × dias ativos/mês × taxa de preenchimento.
 - Receita de anúncios = impressões servidas / 1.000 × eCPM.
