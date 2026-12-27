@@ -11,7 +11,7 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 
 ## Recursos
 - PWA responsiva com manifest, service worker e cache offline básico.
-- 13 unidades / 39 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
+- 13 unidades / 42 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
 - Exercícios de múltipla escolha, verdadeiro/falso, ordenar etapas e completar conceito; cenários simulados de phishing, logs e resposta a incidentes.
 - Feedback explicativo, XP, nível, sequência diária, vidas, gemas, meta diária, revisão espaçada adaptativa, estatísticas e conquistas.
 - Fila por exercício com intervalos de 1, 3, 7, 14, 30 e 60 dias; erros antecipam a revisão para 10 minutos.
