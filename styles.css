@@ -26,3 +26,20 @@ button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 
 /* v1.9 public beta */
 .cq19-connection{font:10px ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--cyan);padding:6px 9px;border:1px solid var(--line);border-radius:20px;white-space:nowrap}.cq19-connection[data-state="offline"]{color:var(--gold);border-color:#806b3d}.v19-panel{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--panel);margin:14px 0}.v19-panel h2{font-size:18px;margin:0 0 10px}.cq19-preview{min-height:160px;display:grid;place-items:center;padding:12px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center;gap:10px}.cq19-preview img{display:block;width:100%;max-width:680px;height:auto;border-radius:8px}.cq19-actions{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}.cq19-connection:focus-visible,.v19-panel :focus-visible{outline:3px solid var(--gold);outline-offset:3px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.nav:focus-visible,.btn:focus-visible,.answer:focus-visible{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--gold)}footer b{color:var(--cyan);font-weight:700}@media(max-width:760px){.cq19-connection{order:3;width:100%;text-align:center}.topbar{height:auto;min-height:78px;flex-wrap:wrap;padding:12px 0}.v19-panel{padding:14px}}
+
+/* v2.1 — calendário e relatório local */
+.cq21-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}
+.cq21-options{display:grid;gap:10px;margin:18px 0}
+.cq21-calendar-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cq21-calendar-head h2{text-transform:capitalize;text-align:center}
+.cq21-calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:16px}
+.cq21-weekday{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0}
+.cq21-day{min-height:70px;border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:5px;background:rgba(255,255,255,.025)}
+.cq21-day.outside{opacity:.38}
+.cq21-day.today{outline:2px solid var(--cyan);outline-offset:1px}
+.cq21-day small{font-size:.65rem;color:var(--cyan)}
+.cq21-day small.done{color:var(--lime)}
+.cq21-report-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.cq21-report-grid dt{color:var(--muted);font-size:.85rem}
+.cq21-report-grid dd{margin:0;font-weight:750;font-size:1.2rem}
+@media(max-width:560px){.cq21-card{padding:14px}.cq21-day{min-height:58px;padding:5px;font-size:.85rem}.cq21-day small{font-size:.56rem}.cq21-report-grid{grid-template-columns:1fr}}
