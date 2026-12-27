@@ -1,3 +1,9 @@
+## 2.8.0-beta — 2026-12-27
+- Unidade de segurança em IA aplicada com quatro cenários determinísticos e laboratório offline: fronteira de confiança, proteção de segredos, autorização de ferramentas e verificação humana.
+- Auditoria estrutural de chaves en/es e novas traduções para a unidade; limitações da revisão editorial histórica documentadas.
+- Kit para escolas e comunidades com planos de aula de 30/45/90 minutos, folha de atividade, gabarito, rubrica e orientações de privacidade.
+- Laboratório não chama modelos/APIs, não transmite prompts e não coleta dados de estudantes.
+
 ## 2.7.0-beta — 2026-12-27
 - Plano personalizável de 90 dias para quatro trilhas (SOC, AppSec, Cloud e GRC), com data inicial e carga semanal configurável.
 - Simulados locais por cinco áreas (SOC, AppSec, Cloud, GRC e Redes), com pontuação e histórico de até 100 tentativas no dispositivo.
