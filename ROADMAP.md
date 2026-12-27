@@ -7,6 +7,13 @@
 - [x] Progressão, estatísticas, conquistas e revisão manual.
 - [x] Planos demonstrativos e documentação de publicação.
 
+## Entregue — v1.2.0
+- [x] Repetição espaçada adaptativa por exercício com intervalos crescentes e reprogramação após erros.
+- [x] Testes automatizados Node.js para currículo, progressão, recompensas, desbloqueio, SRS e importação/exportação.
+- [x] Cenários fictícios adicionais de QR phishing, correlação de logs e exfiltração.
+- [x] Backup JSON validado e migração compatível com progresso v1.1.
+- [x] Melhorias de acessibilidade, foco visível, aria-live e redução de movimento.
+
 ## Próxima etapa — qualidade educacional
 - [ ] Revisão técnica por profissionais de segurança e educadores.
 - [ ] Ampliar exercícios com banco de questões revisado, rubricas e explicações contextualizadas.
