@@ -37,6 +37,14 @@
 - [x] Testes automatizados para validação de importação, conquistas, acessibilidade, sintaxe, renderização e novos cenários.
 - [x] Cache offline atualizado e documentação de desempenho com limites de medição.
 
+## Entregue — v1.5.0
+- [x] Quatro trilhas práticas avançadas de SOC, segurança web, redes e hardening Linux, com etapas ordenadas e recompensas únicas.
+- [x] Avaliação de competências em quatro áreas, usando a resposta mais recente por questão para impedir farm.
+- [x] Relatório individual de evolução com progresso por trilha, XP, competências e recomendações; exportação JSON local.
+- [x] Normalização de progresso v1.5 por IDs conhecidos e compatibilidade aditiva com v1.3/v1.4.
+- [x] Correção de temporada independente do fuso local, com testes na virada de trimestre em zonas distintas.
+- [x] Melhorias de estados ARIA e anúncios de competência para tecnologias assistivas.
+
 ## Próxima etapa — qualidade educacional
 - [ ] Revisão independente do currículo por profissionais de segurança e educadores.
 - [ ] Ampliar exercícios com banco de questões revisado, rubricas e explicações contextualizadas.
