@@ -5,7 +5,7 @@
 - Sessão curta apresenta resumo de acertos/itens e concede até 5 XP uma única vez por dia.
 - Validação de importação inclui meta, data e resumo de revisão.
 - Dois modelos de exercícios gerados foram revisados (completar e ordenar), alterando 100 definições geradas em 50 lições; explicações pedagógicas permanecem obrigatórias.
-- Cobertura automatizada adicionada para fila, deduplicação, meta/importação, anti-farm, clareza dos exercícios e sintaxe de todos os módulos JavaScript. GitHub Actions executou `npm test` com sucesso: 84 testes declarados.
+- Cobertura automatizada adicionada para fila, deduplicação, meta/importação, anti-farm, clareza dos exercícios e sintaxe de todos os módulos JavaScript. GitHub Actions executou `npm test` com sucesso: 85 testes declarados.
 
 ## 1.8.0 — 2026-12-27 (beta)
 - Onboarding inicial com meta diária, nível autodeclarado e tour curto; escolhas não apagam progresso nem concedem XP.
