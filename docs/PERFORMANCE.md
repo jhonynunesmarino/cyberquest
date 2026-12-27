@@ -1,11 +1,17 @@
-# Desempenho — CyberQuest v1.4.0
+# Desempenho e PWA — CyberQuest v1.7.0
 
-## Otimizações
-- O fluxo de resposta atualiza XP, vidas e indicadores por `sync(false)`, sem reconstruir a lista inteira de unidades/questões. A lista é atualizada quando a trilha muda após conclusão ou importação.
-- `initLabs()` continua protegido por `labsInitialized`: o DOM dos laboratórios é montado somente na primeira abertura.
-- Os módulos da academia v1.4 também são inicializados sob demanda pela navegação.
+## Cache e carregamento
+- O service worker utiliza o cache nomeado `cyberquest-shell-v1.7.0`; a ativação remove caches antigos e assume controle das páginas abertas.
+- O shell inclui HTML, CSS, scripts do currículo/progresso/laboratórios e módulos versionados, além dos ícones e manifesto.
+- Os caminhos são relativos à raiz implantada, preservando compatibilidade com GitHub Pages em subcaminho.
+- O cache inicial usa `addAll`: se algum recurso listado falhar, a instalação pode falhar integralmente. Ao adicionar/remover assets, atualizar a lista e testar instalação/atualização offline.
 
-## Medição e limites
-O CI executa testes estruturais em Node.js 20 para verificar que o caminho de resposta não chama `renderUnits()` e que a inicialização lazy dos laboratórios continua protegida. A suíte de validação do candidato passou em 36 testes em 100,4 ms; a execução automática após a integração em `main` também passou em 36 testes em 134,9 ms no runner GitHub Actions. Esse número mede a suíte Node, não o tempo de pintura/layout do navegador.
+## Medições disponíveis nesta entrega
+A árvore Git registra tamanhos de arquivos-fonte em bytes, não transferência comprimida nem tempo de execução. A suíte automatizada é executada por Node.js via `npm test` no workflow do GitHub Actions. Esses números não equivalem a LCP, INP, CLS, FPS, memória ou tempo até interação.
 
-Não foram coletados FPS, Core Web Vitals, memória ou tempos de interação em dispositivos reais nesta entrega. Para números reais, o próximo ciclo deve medir Lighthouse e Performance panel em desktop e Android de entrada. Não atribuímos um ganho percentual sem essa medição.
+Não foi executado Lighthouse nem teste de rede/dispositivo nesta revisão. Portanto, não declaramos pontuação, ganho percentual, Core Web Vitals ou tempo de carregamento. Medições reais pendentes: Lighthouse em desktop e Android, DevTools Network com cache frio/quente, Performance panel e teste offline após atualização do service worker.
+
+## Otimizações preservadas
+- Respostas atualizam indicadores sem reconstruir toda a trilha.
+- Laboratórios e módulos avançados são inicializados sob demanda.
+- Respeito à preferência de movimento reduzido no CSS.
