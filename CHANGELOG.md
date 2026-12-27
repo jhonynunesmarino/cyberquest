@@ -1,21 +1,16 @@
 # Changelog
 
 ## 1.6.0 — 2026-12-27
-- Landing demonstrativa Grátis/Premium com FAQ, preços hipotéticos e aviso de que cobrança/assinatura não estão ativos.
-- Política de Privacidade e Termos de Uso em páginas próprias, com campos do controlador a preencher.
-- Ficha Play Store com título, descrições, palavras-chave, capturas e orientação de ícone.
-- AdMob placeholder sem SDK/IDs/anúncios; rewarded futuro opcional não essencial e intersticiais desativados.
-- Quatro cenários fictícios avançados de resposta a incidentes, explicações e recompensa anti-farm.
-- Auditoria estrutural automatizada de todo o banco de perguntas (enunciados, explicações, opções e coerência de respostas).\n- GitHub Pages preparado para raiz/subpasta com caminhos relativos e cache de service worker versionado v1.6.0; instruções documentadas sem presumir ativação.
-- Documentação dedicada de Play Store, privacidade e AdMob; sem contas, SDKs, IDs fictícios, anúncios ativos ou cobrança.
-- Seis novos casos defensivos simulados (phishing, ransomware, cloud, backup, privilégio e token de fornecedor), com recompensa única integrada à allowlist de progresso.
-- Auditoria estática de foco visível, contraste do rodapé, ARIA da meta diária, alvos de toque de 44 px e orçamento de tamanho dos arquivos.
-- Testes de caminhos relativos, manifest, cache, cenários, anti-farm e qualidade estrutural.
-
-- Preparação para GitHub Pages na raiz/subpasta com caminhos relativos e cache PWA v1.6.0; ativação manual documentada, sem alegar publicação.
-- Ficha Play Store pt-BR, política de privacidade e guia AdMob sem contas, SDK, IDs fictícios, anúncios ativos ou cobrança.
-- Seis casos defensivos simulados novos de phishing, ransomware, cloud, backup, privilégio e token de fornecedor, com recompensa única integrada ao laboratório.
-- Auditoria estática de foco visível, contraste, ARIA, alvos de toque de 44 px e tamanho de arquivos; testes ampliados.
+- Landing Grátis/Premium demonstrativa com FAQ e preço explicitamente hipotético; checkout, Billing e cobrança continuam inativos.
+- Páginas legais de privacidade/termos e documentação adicional em `docs/PRIVACIDADE.md`, com campos do controlador e contato a preencher.
+- Ficha de preparação Play Store em pt-BR, com descrições honestas, categoria, classificação preliminar e checklist de assets/screenshots.
+- Guia AdMob documenta conta, IDs reais, SDK, consentimento e declarações pendentes; nenhum SDK, ID, anúncio ou conta foi configurado.
+- Quatro casos avançados fictícios no módulo v1.6 e seis novos casos defensivos no laboratório existente: phishing, ransomware, cloud, backup, privilégio e token de fornecedor.
+- Recompensas dos seis casos novos integradas ao sistema de laboratório e à allowlist de importação; repetição não concede XP.
+- GitHub Pages preparado para servir na raiz e em subpasta, com caminhos relativos, escopo do service worker e cache versionado v1.6.0; ativação manual documentada sem presumir que esteja ativo.
+- Auditoria estática de foco visível, contraste selecionado, semântica ARIA da meta diária, alvos de toque com altura mínima de 44 px e orçamento de tamanho dos arquivos.
+- Testes automatizados para cenários, anti-farm, validação de progresso, manifest, caminhos relativos, cache, acessibilidade e tamanho dos arquivos.
+- Auditoria estrutural automatizada do banco de questões; revisão pedagógica/factual independente continua pendente.
 
 ## 1.5.0 — 2026-12-27
 - Trilhas avançadas, avaliação por competência, relatório local e correção de temporada UTC.
