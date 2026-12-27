@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.0 — 2026-12-27
+- Terminal Linux simulado em sistema de arquivos fictício, com lista restrita de comandos e missões guiadas verificáveis.
+- Casos de investigação com linha do tempo, eventos fictícios e decisões explicadas.
+- Desafios OWASP conceituais para identificar falhas e escolher correções defensivas, sem exploração real.
+- XP de laboratório separado, integrado ao XP geral, com recompensas únicas e conquistas específicas.
+- Testes Node.js para isolamento do terminal, objetivos, incidentes, OWASP e anti-farm.
+- Novo cache offline para o módulo labs.js e interface responsiva com estados acessíveis.
+
+
 ## 1.2.0 — 2026-12-27
 - Repetição espaçada por exercício: acertos ampliam intervalos (1, 3, 7, 14, 30 e 60 dias); erros antecipam a revisão para 10 minutos.
 - Migração transparente do estado v1.1 para esquema v2, preservando XP, gemas, vidas, sequência e lições concluídas.
