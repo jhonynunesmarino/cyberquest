@@ -1,0 +1,33 @@
+# Roadmap CyberQuest
+
+## Entregue — v1.0.0
+- [x] PWA base, manifest, cache offline e layout responsivo.
+- [x] Currículo introdutório em 13 unidades / 39 lições.
+- [x] Quatro mecânicas de exercício com feedback explicativo.
+- [x] Progressão, estatísticas, conquistas e revisão manual.
+- [x] Planos demonstrativos e documentação de publicação.
+
+## Próxima etapa — qualidade educacional
+- [ ] Revisão técnica por profissionais de segurança e educadores.
+- [ ] Ampliar exercícios com banco de questões revisado, rubricas e explicações contextualizadas.
+- [ ] Implementar repetição espaçada real (intervalos, facilidade, vencimento e fila diária).
+- [ ] Testes automatizados unitários/e2e e auditoria de acessibilidade WCAG.
+- [ ] Melhorar persistência, exportação/importação e recuperação de progresso.
+- [ ] Refinar balanceamento de vidas, economia de gemas e curva de dificuldade.
+
+## Produto e plataforma
+- [ ] Backend opcional com autenticação segura e sincronização consentida.
+- [ ] Sistema de conteúdo versionado e painel editorial.
+- [ ] Laboratórios locais/sandbox adicionais sem alvo externo.
+- [ ] Empacotamento TWA ou Capacitor, assetlinks, assinatura e AAB.
+- [ ] Integração Google Play Billing com validação confiável de compra.
+- [ ] AdMob somente após análise de privacidade, consentimento e políticas.
+- [ ] Telemetria mínima, transparente e opt-in.
+
+## Publicação
+- [ ] Revisão jurídica da política de privacidade e termos.
+- [ ] Ficha, classificação, declarações e testes Play Console.
+- [ ] Teste fechado e validação em dispositivos Android/iOS/desktop.
+- [ ] Revisão de segurança, desempenho e conteúdo.
+
+A aprovação da loja, receita, compatibilidade universal e valor comercial não são garantidos. Prioridade: conteúdo correto, experiência acessível e privacidade por padrão.
