@@ -22,4 +22,4 @@ Acesse http://localhost:8080. Para instalar como PWA, use HTTPS ou localhost.
 - 17 unidades / 56 lições documentadas, exercícios com feedback, XP, revisão, estatísticas e conquistas.
 - Exportação/importação de progresso local e laboratórios defensivos simulados.
 - Desafios e preferências locais; nenhum login ou backend necessário.
-- Monetização e compras não estão ativadas. Não há IDs publicitários, checkout ou assinaturas reais.
+- Monetização e compras não foi ativada. Não há IDs publicitários, checkout ou assinaturas reais.
