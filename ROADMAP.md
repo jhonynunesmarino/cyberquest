@@ -1,5 +1,12 @@
 # Roadmap CyberQuest
 
+## Entregue — v1.7.0
+- [x] Unidade de identidade e acesso em nuvem com MFA, menor privilégio, logs e ciclo de vida de credenciais.
+- [x] Revisão inteligente com fila mista, sessão curta e meta diária configurável.
+- [x] Testes ampliados de currículo, qualidade das questões e fila de revisão.
+- [x] Cache PWA v1.7.0, foco visível e documentação de desempenho/acessibilidade.
+
+
 ## Entregue — v1.6.0
 - [x] Landing Grátis/Premium demonstrativa, FAQ e preço identificado como hipótese.
 - [x] Páginas legais de privacidade/termos e minuta detalhada de privacidade com campos do controlador.
