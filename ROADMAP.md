@@ -1,5 +1,15 @@
 # Roadmap CyberQuest
 
+## Em beta — v1.9.0
+- [x] Versão no rodapé e workflow automatizado do Pages.
+- [x] Cartão PNG local e convite por link.
+- [x] Indicador de conexão e fila adaptativa de revisão vencida/erros recentes.
+- [x] Foco de teclado reforçado e teste automatizado de contraste.
+- [x] Material honesto para Instagram, TikTok, YouTube e vídeo curto.
+- [ ] Confirmar Pages → GitHub Actions e deploy público depois do merge.
+- [ ] Testes manuais completos com teclado, leitor de tela e dispositivos reais.
+
+
 ## Em validação — v1.7.0 (parcial)
 - [x] Fila inteligente mistura revisões SRS vencidas e erros recentes sem duplicatas.
 - [x] Meta de revisão 5/10/20 persistida e validada na importação/exportação.
