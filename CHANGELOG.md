@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.0 — 2026-12-27
+- Simulador visual e offline do caminho DNS → TCP → TLS → HTTP, com etapas, direção dos pacotes e explicação das proteções por camada.
+- Centro SIEM com eventos fictícios, filtros por severidade/origem/usuário/texto, correlação e triagem orientada.
+- Desafios OWASP em três etapas: evidência, identificação da falha e correção defensiva.
+- Temporadas trimestrais e placar pessoal local, sem backend, rede social ou jogadores fictícios.
+- Certificado interno com código de verificação local, explicitamente sem validade oficial ou assinatura digital.
+- Revisão de acessibilidade/desempenho: skip link, foco visível, regiões de estado, redução de movimento, layout mobile e testes estáticos.
+- Compatibilidade aditiva com progresso v1.3 e cache PWA atualizado.
+
+
 ## 1.3.0 — 2026-12-27
 - Terminal Linux simulado em sistema de arquivos fictício, com lista restrita de comandos e missões guiadas verificáveis.
 - Casos de investigação com linha do tempo, eventos fictícios e decisões explicadas.
