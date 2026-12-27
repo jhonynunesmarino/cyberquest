@@ -1,3 +1,11 @@
+## v2.7.0-beta — carreira, avaliação e comunidade
+- [x] Plano de 90 dias personalizável em SOC, AppSec, Cloud e GRC; data inicial e horas semanais.
+- [x] Simulados por área em cinco competências e histórico local de até 100 tentativas.
+- [x] Lista inicial de comunidades e roteiro de abordagem honesto, sem envio automático ou parceria presumida.
+- [ ] Revisão especializada do currículo de carreira e dos simulados.
+- [ ] Testes com leitores de tela, navegadores móveis e dispositivos reais.
+- [ ] Aprovação do Muse antes de integrar e publicar a candidata.
+
 ## v2.6.0-beta — laboratório e lançamento beta
 - [x] Centro de threat hunting com três cenários de telemetria fictícia e triagem contextual.
 - [x] Unidade avançada de APIs com BOLA, atribuição em massa, rate limiting e proteção de logs/segredos.
