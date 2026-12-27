@@ -1,5 +1,17 @@
 # Roadmap CyberQuest
 
+## Candidato — v2.1.0
+- [x] Migrar renderização dinâmica para APIs DOM seguras e adicionar regressões anti-XSS.
+- [x] Expandir currículo com Segurança em APIs e Forense Digital Básica Simulada.
+- [x] Criar desafio semanal temático e calendário local.
+- [x] Gerar relatório PDF local para revisão/compartilhamento.
+- [x] Carregamento sob demanda de módulos avançados e orçamento automatizado de tamanho.
+- [ ] Validar PDF, calendário e experiência offline em Android/iOS reais.
+- [ ] Medir Lighthouse/Core Web Vitals e uso de memória em aparelhos de entrada.
+- [ ] Revisar manualmente fluxos de leitor de tela e teclado após as alterações.
+- [ ] Aprovação do Muse antes da tag estável 2.1.0.
+
+
 ## Candidato — v2.0.0-rc.1
 - [x] Endurecer importação JSON contra payloads com HTML/script e chaves de protótipo.
 - [x] CSP inicial e documentação dos limites de headers no GitHub Pages.
