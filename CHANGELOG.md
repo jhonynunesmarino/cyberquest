@@ -1,18 +1,22 @@
 # Changelog
 
+## 1.7.0 — 2026-12-27
+- Cinco lições práticas: redes sociais, golpes PIX/bancários simulados, trabalho remoto, backup/recuperação e IA/deepfakes defensivos.
+- Missões diárias e semanais com datas UTC, atividades únicas e recompensas anti-farm.
+- Modo desafio opcional de 60 segundos, sem penalidade na trilha normal e com uma tentativa diária.
+- Mascote original CyberSentinela, dicas contextuais e celebrações.
+- Preparação TWA documentada: exemplo de Digital Asset Links, Bubblewrap/PWABuilder, AAB e checklist de testes.
+- Testes automatizados e cache offline atualizados. Nenhuma chave foi gerada.
+
 ## 1.6.0 — 2026-12-27
-- Landing demonstrativa Grátis/Premium com FAQ, preços hipotéticos e aviso de que cobrança/assinatura não estão ativos.
-- Política de Privacidade e Termos de Uso em páginas próprias, com campos do controlador a preencher.
-- Ficha Play Store com título, descrições, palavras-chave, capturas e orientação de ícone.
-- AdMob placeholder sem SDK/IDs/anúncios; rewarded futuro opcional não essencial e intersticiais desativados.
-- Quatro cenários fictícios avançados de resposta a incidentes, explicações e recompensa anti-farm.
-- Auditoria estrutural automatizada de todo o banco de perguntas (enunciados, explicações, opções e coerência de respostas).\n- Testes automatizados e cache PWA atualizados.
+- Landing demonstrativa Grátis/Premium, minutas legais, ficha Play Store, placeholder AdMob e cenários avançados de incidentes.
+- Auditoria estrutural automatizada do banco de perguntas.
 
 ## 1.5.0 — 2026-12-27
 - Trilhas avançadas, avaliação por competência, relatório local e correção de temporada UTC.
 
 ## 1.4.0 — 2026-12-27
-- Simuladores de rede, SIEM, OWASP, temporadas, certificado interno e melhorias de acessibilidade.
+- Simuladores de rede, SIEM, OWASP, temporadas e melhorias de acessibilidade.
 
 ## 1.3.0 — 2026-12-27
 - Terminal fictício, investigações e desafios OWASP defensivos.
