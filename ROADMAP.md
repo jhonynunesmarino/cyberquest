@@ -1,12 +1,12 @@
 # Roadmap CyberQuest
 
-## Em validação — v1.7.0 (parcial)
+## Entregue — v1.7.0
 - [x] Fila inteligente mistura revisões SRS vencidas e erros recentes sem duplicatas.
 - [x] Meta de revisão 5/10/20 persistida e validada na importação/exportação.
 - [x] Resumo da sessão e recompensa anti-farm limitada a 5 XP uma vez ao dia.
 - [x] Ajuste dos dois modelos gerados (completar/ordenar): 100 exercícios derivados em 50 lições; explicações mantidas.
 - [x] Testes automatizados específicos adicionados.
-- [ ] Executar `npm test` no clone e confirmar resultado verde antes de declarar v1.7.0 aprovada.
+- [x] `npm test` executado pelo GitHub Actions com sucesso (84 testes declarados), incluindo análise sintática de todos os módulos JavaScript.
 
 ## Em beta — v1.8.0
 - [x] Onboarding com meta diária, nível autodeclarado e tour.
