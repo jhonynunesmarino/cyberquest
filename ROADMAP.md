@@ -1,3 +1,11 @@
+## v2.8.0-beta — segurança em IA, idiomas e kit educacional
+- [x] Laboratório simulado offline com quatro cenários de risco e controles defensivos.
+- [x] Auditoria automatizada das novas chaves de interface en/es.
+- [x] Kit inicial para escolas/comunidades: planos de aula, atividade, gabarito, rubrica e privacidade.
+- [ ] Revisão humana integral por falantes proficientes das telas históricas en/es.
+- [ ] Testes de acessibilidade em leitores de tela e aparelhos reais.
+- [ ] Aprovação do Muse antes do merge/publicação.
+
 ## v2.7.0-beta — carreira, avaliação e comunidade
 - [x] Plano de 90 dias personalizável em SOC, AppSec, Cloud e GRC; data inicial e horas semanais.
 - [x] Simulados por área em cinco competências e histórico local de até 100 tentativas.
