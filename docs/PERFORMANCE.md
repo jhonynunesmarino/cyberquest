@@ -1,11 +1,12 @@
-# Desempenho — CyberQuest v1.4.0
+# Desempenho e PWA — CyberQuest v1.7.0
 
-## Otimizações
-- O fluxo de resposta atualiza XP, vidas e indicadores por `sync(false)`, sem reconstruir a lista inteira de unidades/questões. A lista é atualizada quando a trilha muda após conclusão ou importação.
-- `initLabs()` continua protegido por `labsInitialized`: o DOM dos laboratórios é montado somente na primeira abertura.
-- Os módulos da academia v1.4 também são inicializados sob demanda pela navegação.
+## Cache e carregamento
+- Cache do shell versionado como `cyberquest-shell-v1.7.0`; a ativação remove o cache anterior e assume controle das páginas abertas.
+- O novo módulo `v17.js` foi incluído explicitamente no precache. Todos os caminhos permanecem relativos para funcionar na raiz e em subpastas como GitHub Pages.
+- A revisão inteligente é carregada como um módulo local leve e só monta seus controles na tela de revisão; não adiciona dependências externas nem chamadas de rede.
 
-## Medição e limites
-O CI executa testes estruturais em Node.js 20 para verificar que o caminho de resposta não chama `renderUnits()` e que a inicialização lazy dos laboratórios continua protegida. A suíte de validação do candidato passou em 36 testes em 100,4 ms; a execução automática após a integração em `main` também passou em 36 testes em 134,9 ms no runner GitHub Actions. Esse número mede a suíte Node, não o tempo de pintura/layout do navegador.
+## Medições verificáveis
+A suíte mede bytes dos arquivos estáticos e aplica orçamento ao conjunto crítico. O valor exato por arquivo e o tempo da suíte devem ser obtidos pelo runner CI no commit desta versão; não há medição de Lighthouse, Core Web Vitals, memória, FPS ou latência de interação em navegador nesta entrega. Não declaramos ganhos percentuais nem tempos de carregamento sem coleta real.
 
-Não foram coletados FPS, Core Web Vitals, memória ou tempos de interação em dispositivos reais nesta entrega. Para números reais, o próximo ciclo deve medir Lighthouse e Performance panel em desktop e Android de entrada. Não atribuímos um ganho percentual sem essa medição.
+## Validação manual pendente
+Executar Lighthouse em desktop e Android de entrada, conferir cache frio/quente e atualização após instalação, testar modo offline e confirmar que a versão antiga do service worker é removida. Testes com throttling e dispositivo físico ainda são necessários.

@@ -1,10 +1,7 @@
-# Auditoria automatizada de qualidade das perguntas — v1.6
+# Qualidade pedagógica das questões — v1.7.0
 
-O teste question-quality-v16 percorre todo o currículo publicado no código e verifica:
-- pelo menos 39 lições e quatro exercícios por lição;
-- enunciado e explicação presentes;
-- opções suficientes e sem duplicatas;
-- consistência entre resposta e tipo (múltipla escolha, verdadeiro/falso, completar e ordenar);
-- ausência de marcadores comuns de conteúdo provisório.
+A auditoria percorre o banco inteiro, incluindo a unidade **Identidade e acesso em nuvem**. Cada lição gera quatro formatos (escolha, verdadeiro/falso, completar e ordenar), todos com explicação após a resposta. Os testes verificam enunciados e explicações não vazios, resposta compatível com as opções, alternativas sem duplicação e cobertura dos temas MFA, menor privilégio, logs de acesso e ciclo de vida de credenciais.
 
-Esta é uma verificação estrutural automatizada, não uma revisão pedagógica independente nem validação factual por especialista. A próxima etapa continua sendo revisão humana por profissionais de segurança e educação, com fontes, nível de dificuldade, acessibilidade linguística e atualização periódica.
+A revisão editorial desta versão também prioriza cenários com contexto observável e resposta proporcional: negar aprovações de login não solicitadas, conceder papéis temporários e restritos, investigar logs sem declarar comprometimento sem evidência e revogar acessos de fornecedores encerrados. Distratores genéricos/absurdos foram evitados nas novas questões.
+
+**Limite honesto:** verificações automáticas detectam problemas estruturais, não garantem que toda questão antiga seja pedagogicamente perfeita nem substituem revisão independente por educadores e profissionais de segurança. A revisão humana externa e a validação factual contínua permanecem pendentes.
