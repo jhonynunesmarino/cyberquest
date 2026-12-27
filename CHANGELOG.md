@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.8.0 — 2026-12-27 (beta)
+- Onboarding inicial com meta diária, nível autodeclarado e tour curto; escolhas não apagam progresso nem concedem XP.
+- Meta diária configurável (10/20/30 XP), com indicador sincronizado e compatibilidade com progresso legado.
+- Sons opcionais, desligados por padrão, sem dependências externas e respeitando movimento reduzido.
+- Área Beta com feedback exportável/copiável e checklist manual persistido localmente.
+- Scripts com `defer`, cache PWA versionado e módulo v1.8 pré-armazenado.
+- Revisão pedagógica inicial e limites documentados; revisão profissional independente permanece necessária.
+
+
 ## 1.7.0 — 2026-12-27
 - Cinco lições práticas: redes sociais, golpes PIX/bancários simulados, trabalho remoto, backup/recuperação e IA/deepfakes defensivos.
 - Missões diárias e semanais com datas UTC, atividades únicas e recompensas anti-farm.

@@ -1,5 +1,14 @@
 # Roadmap CyberQuest
 
+## Em beta — v1.8.0
+- [x] Onboarding com meta diária, nível autodeclarado e tour.
+- [x] Sons opcionais, desligados por padrão e respeitando movimento reduzido.
+- [x] Página Beta com feedback e checklist de testes.
+- [x] Cache PWA versionado e scripts deferidos.
+- [ ] Testes reais com usuários, leitores de tela e aparelhos Android.
+- [ ] Revisão independente por educador e profissional de segurança.
+
+
 ## Entregue — v1.7.0
 - [x] Cinco lições para segurança social, golpes PIX/bancários, trabalho remoto, backup/recuperação e deepfakes defensivos.
 - [x] Missões diárias e semanais com recompensas únicas e anti-farm.
