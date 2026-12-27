@@ -11,17 +11,18 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 
 ## Recursos
 - PWA responsiva com manifest, service worker e cache offline básico.
-- 13 unidades / 42 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
+- 13 unidades / 39 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
 - Exercícios de múltipla escolha, verdadeiro/falso, ordenar etapas e completar conceito; cenários simulados de phishing, logs e resposta a incidentes.
 - Feedback explicativo, XP, nível, sequência diária, vidas, gemas, meta diária, revisão espaçada adaptativa, estatísticas e conquistas.
 - Fila por exercício com intervalos de 1, 3, 7, 14, 30 e 60 dias; erros antecipam a revisão para 10 minutos.
 - Exportação/importação de progresso JSON com validação e compatibilidade com dados da v1.1.
 - Cenários fictícios adicionais de QR phishing, correlação de logs e resposta a suspeita de exfiltração.
-- Foco visível, mensagens acessíveis e respeito à preferência por movimento reduzido.
+- Foco visível, navegação por teclado, diálogo com gestão de foco, mensagens aria-live e respeito à preferência por movimento reduzido.
+- Conquistas com descrições e progresso numérico/visual; importação valida campos, limites e IDs conhecidos dos laboratórios.
 - Progresso salvo localmente via localStorage.
 - Tela Grátis/Premium com placeholders de anúncio e demonstração Premium sem cobrança.
 
-- Laboratórios offline: terminal Linux com sistema de arquivos fictício, investigações com timeline e desafios OWASP defensivos.
+- Laboratórios offline: seis missões de terminal Linux com sistema de arquivos fictício, duas investigações com timeline e cinco desafios OWASP defensivos (SQLi, XSS, controle de acesso, CSRF e configuração insegura).
 - Missões verificáveis, XP de laboratório e conquistas próprias, com recompensa única para evitar farm.
 
 ## Testes automatizados
