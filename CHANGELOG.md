@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.4.0 — 2026-12-27
+- Catálogos de interface revisados em pt-BR, inglês e espanhol; seleção de idioma persistente e atualização de textos dinâmicos da interface.
+- Conteúdo pedagógico das lições e exercícios permanece em pt-BR, com aviso claro no seletor de idioma.
+- Polimento visual, estados de interação discretos, foco de teclado consistente e respeito a movimento reduzido.
+- Página pública de status e roadmap, com estado real do release e pendências da Play Store.
+- Preparação de release estável, checklist de publicação Android e testes de regressão estrutural e orçamento de tamanho.
+- IDs de lições, estrutura do currículo e armazenamento do progresso preservados.
+
 ## 2.3.0 — 2026-12-27
 - Estrutura i18n em catálogo separado (i18n.js), pt-BR ativo e esqueletos en/es sem tradução automática; interface mantém pt-BR quando o idioma ainda não foi revisado.
 - Modo foco local e tema claro opcional com foco visível e respeito a movimento reduzido.
