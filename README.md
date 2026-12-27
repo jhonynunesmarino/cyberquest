@@ -21,6 +21,9 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 - Progresso salvo localmente via localStorage.
 - Tela Grátis/Premium com placeholders de anúncio e demonstração Premium sem cobrança.
 
+- Laboratórios offline: terminal Linux com sistema de arquivos fictício, investigações com timeline e desafios OWASP defensivos.
+- Missões verificáveis, XP de laboratório e conquistas próprias, com recompensa única para evitar farm.
+
 ## Testes automatizados
 Execute `npm test` com Node.js (sem dependências externas).
 
@@ -31,6 +34,6 @@ Todos os cenários são fictícios e defensivos. Não há exploração ou acesso
 Consulte [docs/PLAY-STORE.md](docs/PLAY-STORE.md) para hospedagem HTTPS, TWA/Capacitor, AAB, privacidade, ficha da loja, classificação, AdMob e Billing. A aprovação depende de testes e políticas externas e não é garantida.
 
 ## Estrutura
-`index.html`, `styles.css`, `app.js`, `curriculum.js`, `manifest.webmanifest`, `service-worker.js`, `assets/icon.svg`, `docs/PLAY-STORE.md`.
+`index.html`, `styles.css`, `app.js`, `curriculum.js`, `progress.js`, `labs.js`, `manifest.webmanifest`, `service-worker.js`, `assets/icon.svg`, `docs/PLAY-STORE.md`.
 
 Licença: ainda não definida. Defina uma licença antes de aceitar contribuições externas.
