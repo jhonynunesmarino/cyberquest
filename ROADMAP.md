@@ -1,17 +1,23 @@
 # Roadmap CyberQuest
 
-## Consolidação — v2.3.0
-- [x] Catálogo i18n separado, pt-BR e esqueletos en/es sem tradução automática.
-- [x] Modo foco e tema claro opcional.
-- [x] Códigos locais de desafio entre amigos, resposta e comparação sem servidor.
-- [x] Relatório editorial de cobertura e lacunas.
-- [x] Guia do dono do produto: atualização, publicação, monetização e suporte.
-- [ ] Revisão humana final de TalkBack, VoiceOver, zoom 200% e contraste em aparelhos físicos.
-- [ ] Traduções en/es por tradutores/revisores humanos antes de habilitar os idiomas.
-- [ ] Validar códigos com duas pessoas e dispositivos distintos; checksum não é antifraude.
-- [ ] Aprovação do Muse antes de tag/release estável.
+## v2.4.0 — preparação de release estável
+- [x] Catálogos pt-BR/en/es para navegação, preferências, controles e mensagens recorrentes da interface.
+- [x] Seleção de idioma persistente; lições e exercícios permanecem em pt-BR com aviso explícito.
+- [x] Polimento de microinterações, foco visível, teclado e movimento reduzido.
+- [x] Página pública de status e roadmap.
+- [x] Notas de lançamento e checklist Play Store.
+- [x] Testes estruturais de interface, regressão básica e orçamento de tamanho.
+- [ ] Revisão humana final das telas completas em inglês e espanhol, incluindo textos dinâmicos menos frequentes.
+- [ ] Capturas reais de Android, validação TalkBack/VoiceOver e testes em aparelhos físicos.
+- [ ] Gerar e validar pacote Android (TWA/AAB), assinatura, Digital Asset Links e teste interno.
+- [ ] Preencher responsável e e-mail de suporte, política de privacidade pública e declarações Data Safety/IARC no Play Console.
+- [ ] Aprovação final do Muse e criação da tag estável v2.4.0.
 
-## Candidato — v2.2.0-beta
+## Consolidação — v2.3.0
+- [x] Catálogo i18n inicial, modo foco, tema claro, desafios locais e documentação do dono.
+- [ ] Validar códigos sociais com duas pessoas e dispositivos distintos; checksum não é antifraude.
+- [ ] Revisão manual de acessibilidade em aparelhos físicos.
+
+## Beta — v2.2.0
 - [x] Kit beta, unidades mobile e privacidade, prova simulada, meta semanal e lembrete local.
 - [ ] Executar roteiros em aparelhos Android e iPhone/iPad reais.
-- [ ] Validar acessibilidade, exportações e desempenho nos navegadores-alvo.

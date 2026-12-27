@@ -67,3 +67,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .v23-code{font:12px ui-monospace,monospace;overflow-wrap:anywhere;resize:vertical}.v23-panel button{margin:5px 6px 5px 0}.v23-result{margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:9px;overflow-wrap:anywhere}.v23-gaps{padding-left:22px;line-height:1.7}.v23-gaps li{margin:8px 0}
 :root[data-cq-theme="light"] .v23-panel{box-shadow:0 2px 8px #20364b12}
 @media(prefers-reduced-motion:reduce){.cq23-focus *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* v2.4.0 — restrained micro-interactions and predictable focus states */
+:where(button,a,input,select,textarea,[role="button"]){-webkit-tap-highlight-color:transparent}
+button,.btn,.nav,.lesson-row,.answer,.unit,.achievement,.plan{transition:background-color .16s ease,border-color .16s ease,transform .16s ease,box-shadow .16s ease}
+button:not(:disabled):active,.btn:not(:disabled):active,.nav:active{transform:translateY(1px)}
+@media(hover:hover){.btn:not(:disabled):hover,.icon-btn:not(:disabled):hover{filter:brightness(1.08)}.lesson-row:not(:disabled):hover,.answer:not(:disabled):hover{box-shadow:0 5px 18px #0002}.unit:hover,.achievement:hover{transform:translateY(-2px)}}
+:focus-visible{outline:3px solid var(--cyan)!important;outline-offset:3px!important}
+:where(button,a,input,select,textarea):disabled{cursor:not-allowed}
+@media(prefers-reduced-motion:reduce){:where(button,a,input,select,textarea,.unit,.achievement,.plan,.nav,.answer,.lesson-row){transition:none!important;animation:none!important;scroll-behavior:auto!important}}
