@@ -9,7 +9,7 @@ Este repositório contém uma PWA web. **Não é um AAB e não está pronto para
 4. Contas pessoais novas podem ter requisitos adicionais de teste fechado antes da produção. Consulte o painel para os requisitos atuais.
 
 ## 2. Publicar a PWA na web
-1. Hospede a raiz deste repositório em HTTPS (GitHub Pages ou hospedagem equivalente).
+1. Hospede a pasta `cyberquest/` em HTTPS (GitHub Pages ou hospedagem equivalente).
 2. Confirme manifest, ícone, escopo, service worker, navegação offline e instalação em Android/desktop.
 3. Faça testes reais em Chrome, Safari/iOS e navegadores de desktop. iOS usa fluxo “Adicionar à Tela de Início”; o suporte PWA varia entre versões.
 4. Configure domínio, HTTPS, cabeçalhos e monitoramento. O cache atual é básico e não substitui testes de atualização.

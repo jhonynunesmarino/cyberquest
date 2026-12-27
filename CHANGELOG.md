@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 — 2026-12-27
+- Corrigido o currículo: quatro exercícios coerentes por lição, com respostas e explicações explícitas.
+- Opções e etapas são embaralhadas; verdadeiro/falso usa respostas literais e preencher aceita conceito-chave.
+- XP e gemas somente na primeira conclusão; revisão concede 5 XP e nenhuma gema.
+- Corrigido desbloqueio para validar a unidade anterior.
+- Removidas fontes remotas; fontes do sistema funcionam offline.
+- Ícones PNG 192x192 e 512x512 adicionados ao manifest e cache.
+
+
 ## 1.0.0 — 2026-12-27
 - Criada a experiência CyberQuest independente dentro de `cyberquest/`.
 - PWA responsiva com manifest, service worker e cache offline essencial.
