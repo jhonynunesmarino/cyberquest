@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.2.0-beta — 2026-12-27
+- Kit beta com roteiros para Android/iOS e navegadores móveis/desktop, checklist local e status informativo sem alegar testes físicos concluídos.
+- Formulário local de bug com rascunho, exportação JSON e orientação para não incluir dados pessoais ou segredos.
+- Duas unidades novas: Segurança mobile Android/iOS e Privacidade avançada e governança de dados (seis lições).
+- Prova simulada iniciante com 12 questões, 15 minutos, resultado por área e aviso explícito de que não é certificação oficial.
+- Meta semanal configurável em dias de estudo e lembrete opcional enquanto o app estiver aberto; sem push ou execução em segundo plano.
+- Revisão editorial dos novos textos e documentação de compatibilidade/limitações.
+- Aguardando execução da suíte e beta em aparelhos reais; o status não declara validação de campo.
+
+# Changelog
+
 ## 2.1.0 — 2026-12-27
 - Migração dos caminhos dinâmicos de renderização para createElement/textContent/replaceChildren, incluindo currículo, exercícios, revisão, estatísticas, conquistas, laboratórios, SIEM/OWASP, trilhas e casos de incidente.
 - Adicionadas unidades de Segurança em APIs e Forense Digital Básica Simulada (seis lições novas).
