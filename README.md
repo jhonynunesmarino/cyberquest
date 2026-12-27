@@ -1,5 +1,12 @@
 # CyberQuest
 
+## v1.7.0 — implementação publicada, aprovação pendente
+- Revisão inteligente funcional: fila combina revisões vencidas e exercícios de lições com erros recentes, sem duplicatas; meta 5/10/20 salva localmente e validada no backup.
+- Sessão apresenta acertos e total revisado; concede no máximo 5 XP uma vez por dia.
+- Gerador pedagógico ajustado em 2 modelos: completar agora exige a resposta completa (ou a primeira etapa explicitamente indicada); ordenar distingue fluxos específicos e fluxo defensivo geral. A mudança afeta 100 exercícios gerados (50 lições × 2 formatos).
+- Testes novos cobrem fila, deduplicação, meta/importação, anti-farm e clareza dos formatos. Execução local de `npm test` ainda aguarda validação do responsável.
+- Status permanece parcial até a suíte ser executada no clone e aprovada.
+
 ## v1.7.0 — profundidade e retenção
 - Cinco lições práticas: redes sociais, golpes PIX/bancários, trabalho remoto, backup/recuperação e IA/deepfakes.
 - Missões diárias/semanais anti-farm, desafio opcional de 60 segundos e mascote CyberSentinela.
