@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.0 — 2026-12-27
+- Trilhas práticas avançadas de SOC, segurança web, redes e hardening Linux, com etapas ordenadas e recompensa única.
+- Avaliação de competências independente em quatro áreas; cada questão considera a resposta mais recente, sem farm de pontuação.
+- Relatório local de evolução com XP, lições, laboratórios, trilhas, competências e recomendações; prévia e exportação JSON.
+- Interface responsiva, estados acessíveis, sem backend ou comparação fictícia entre alunos.
+- Engine `v15.js` e cache PWA versionado para uso offline.
+
+
 ## 1.4.0 — 2026-12-27
 - Validação rigorosa do estado de laboratório importado: tipos, limites, IDs conhecidos e coerência de XP/conquistas, preservando backups v1.2/v1.3.
 - Corrigido o estado de missão concluída para não exibir `undefined` como próximo objetivo.

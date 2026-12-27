@@ -54,6 +54,13 @@
 - [ ] AdMob somente após análise de privacidade, consentimento e políticas.
 - [ ] Telemetria mínima, transparente e opt-in.
 
+## Entregue — v1.5.0
+- [x] Trilhas práticas avançadas de SOC, segurança web, redes e hardening Linux.
+- [x] Avaliação por competência independente em quatro áreas, com atualização pela última resposta.
+- [x] Relatório local de evolução com prévia e exportação JSON.
+- [x] Testes automatizados de progressão ordenada, anti-farm, pontuação por área, relatório e compatibilidade de progresso.
+- [x] Interface responsiva e cache PWA offline atualizado.
+
 ## Publicação
 - [ ] Revisão jurídica da política de privacidade e termos.
 - [ ] Ficha, classificação, declarações e testes Play Console.

@@ -30,6 +30,9 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 
 - Temporadas v1.4 preservam a pontuação registrada ao consultar o placar, inclusive em datas de teste controladas; a pontuação não pode ser repetida na mesma temporada.
 
+- Academia v1.5: trilhas práticas avançadas de SOC, web, redes e Linux; avaliação de competência por área e relatório de evolução exportável em JSON.
+- Avaliações e relatórios são locais, sem backend, sincronização ou ranking externo.
+
 ## Testes automatizados
 Execute `npm test` com Node.js (sem dependências externas). A suíte contém 21 testes cobrindo trilha, laboratórios v1.3 e módulos v1.4.
 
