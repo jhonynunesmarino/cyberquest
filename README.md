@@ -28,15 +28,15 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 - Certificado interno com código verificável apenas no perfil local; não possui validade oficial nem assinatura digital.
 
 ## Testes automatizados
-Execute `npm test` com Node.js (sem dependências externas).
+Execute `npm test` com Node.js (sem dependências externas). A suíte contém 21 testes cobrindo trilha, laboratórios v1.3 e módulos v1.4.
 
 ## Segurança e limitações
-Todos os cenários são fictícios e defensivos. Não há exploração ou acesso a sistemas reais, backend, contas, sincronização, analytics, publicidade ativa, compras ou certificação. O progresso fica no dispositivo/navegador. A repetição espaçada é local e baseada em acertos/erros por exercício; não sincroniza entre dispositivos. A recuperação de vidas ocorre ao virar o dia local. O suporte PWA varia entre plataformas e versões.
+Todos os cenários são fictícios e defensivos. Não há exploração ou acesso a sistemas reais, backend, contas, sincronização, analytics, publicidade ativa, compras ou certificação. O progresso fica no dispositivo/navegador. A repetição espaçada é local e baseada em acertos/erros por exercício; não sincroniza entre dispositivos. A recuperação de vidas ocorre ao virar o dia local. O suporte PWA varia entre plataformas e versões. A revisão de acessibilidade/desempenho da v1.4 foi estática e cobriu foco visível, skip link, estados anunciados, movimento reduzido e breakpoints mobile; não substitui auditoria WCAG, axe/Lighthouse nem testes físicos em toda a frota Android. O placar é individual/local, não uma classificação entre jogadores. O código de certificado usa verificação local simples, não assinatura criptográfica, e não tem validade oficial.
 
 ## Publicação
 Consulte [docs/PLAY-STORE.md](docs/PLAY-STORE.md) para hospedagem HTTPS, TWA/Capacitor, AAB, privacidade, ficha da loja, classificação, AdMob e Billing. A aprovação depende de testes e políticas externas e não é garantida.
 
 ## Estrutura
-`index.html`, `styles.css`, `app.js`, `curriculum.js`, `progress.js`, `labs.js`, `manifest.webmanifest`, `service-worker.js`, `assets/icon.svg`, `docs/PLAY-STORE.md`.
+`index.html`, `styles.css`, `app.js`, `curriculum.js`, `progress.js`, `labs.js`, `v14.js`, `manifest.webmanifest`, `service-worker.js`, `assets/icon.svg`, `docs/PLAY-STORE.md`.
 
 Licença: ainda não definida. Defina uma licença antes de aceitar contribuições externas.
