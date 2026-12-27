@@ -1,5 +1,15 @@
 # Roadmap CyberQuest
 
+## Entregue — v1.7.0
+- [x] Cinco lições para segurança social, golpes PIX/bancários, trabalho remoto, backup/recuperação e deepfakes defensivos.
+- [x] Missões diárias e semanais com recompensas únicas e anti-farm.
+- [x] Desafio cronometrado opcional sem penalidade na trilha principal.
+- [x] Mascote original com dicas contextuais e celebrações.
+- [x] Preparação TWA documentada e exemplo de assetlinks sem fingerprints reais.
+- [x] Testes, compatibilidade e cache PWA atualizados.
+
+# Roadmap CyberQuest
+
 ## Entregue — v1.6.0
 - [x] Landing Grátis/Premium demonstrativa, FAQ e preço identificado como hipótese.
 - [x] Páginas legais de privacidade/termos e minuta detalhada de privacidade com campos do controlador.

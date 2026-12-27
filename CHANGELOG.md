@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.7.0 — 2026-12-27
+- Cinco lições práticas: redes sociais, golpes PIX/bancários simulados, trabalho remoto, backup/recuperação e IA/deepfakes defensivos.
+- Missões diárias e semanais com datas UTC, atividades únicas e recompensas anti-farm.
+- Modo desafio opcional de 60 segundos, sem penalidade na trilha normal e com uma tentativa diária.
+- Mascote original CyberSentinela, dicas contextuais e celebrações.
+- Preparação TWA documentada: exemplo de Digital Asset Links, Bubblewrap/PWABuilder, AAB e checklist de testes.
+- Testes automatizados e cache offline atualizados. Nenhuma chave foi gerada.
+
+# Changelog
+
 ## 1.6.0 — 2026-12-27
 - Landing Grátis/Premium demonstrativa com FAQ e preço explicitamente hipotético; checkout, Billing e cobrança continuam inativos.
 - Páginas legais de privacidade/termos e documentação adicional em `docs/PRIVACIDADE.md`, com campos do controlador e contato a preencher.
