@@ -6,7 +6,7 @@
 - [x] Resumo da sessão e recompensa anti-farm limitada a 5 XP uma vez ao dia.
 - [x] Ajuste dos dois modelos gerados (completar/ordenar): 100 exercícios derivados em 50 lições; explicações mantidas.
 - [x] Testes automatizados específicos adicionados.
-- [x] `npm test` executado pelo GitHub Actions com sucesso (84 testes declarados), incluindo análise sintática de todos os módulos JavaScript.
+- [x] `npm test` executado pelo GitHub Actions com sucesso (85 testes declarados), incluindo análise sintática de todos os módulos JavaScript.
 
 ## Em beta — v1.8.0
 - [x] Onboarding com meta diária, nível autodeclarado e tour.
