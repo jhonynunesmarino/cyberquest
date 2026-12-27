@@ -6,7 +6,11 @@
 - Ficha Play Store com título, descrições, palavras-chave, capturas e orientação de ícone.
 - AdMob placeholder sem SDK/IDs/anúncios; rewarded futuro opcional não essencial e intersticiais desativados.
 - Quatro cenários fictícios avançados de resposta a incidentes, explicações e recompensa anti-farm.
-- Auditoria estrutural automatizada de todo o banco de perguntas (enunciados, explicações, opções e coerência de respostas).\n- Testes automatizados e cache PWA atualizados.
+- Auditoria estrutural automatizada de todo o banco de perguntas (enunciados, explicações, opções e coerência de respostas).\n- GitHub Pages preparado para raiz/subpasta com caminhos relativos e cache de service worker versionado v1.6.0; instruções documentadas sem presumir ativação.
+- Documentação dedicada de Play Store, privacidade e AdMob; sem contas, SDKs, IDs fictícios, anúncios ativos ou cobrança.
+- Seis novos casos defensivos simulados (phishing, ransomware, cloud, backup, privilégio e token de fornecedor), com recompensa única integrada à allowlist de progresso.
+- Auditoria estática de foco visível, contraste do rodapé, ARIA da meta diária, alvos de toque de 44 px e orçamento de tamanho dos arquivos.
+- Testes de caminhos relativos, manifest, cache, cenários, anti-farm e qualidade estrutural.
 
 ## 1.5.0 — 2026-12-27
 - Trilhas avançadas, avaliação por competência, relatório local e correção de temporada UTC.
