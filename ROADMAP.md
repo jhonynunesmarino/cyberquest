@@ -1,3 +1,12 @@
+## v2.5.0 — expansão avançada de conteúdo
+- [x] Threat intelligence: ciclo, avaliação de fontes e compartilhamento responsável.
+- [x] Resposta a incidentes em nuvem: triagem de identidade, preservação de logs, contenção e recuperação.
+- [x] Segurança de IA: prompt injection defensivo, privacidade e supervisão humana.
+- [x] IoT/OT, tecnologias assistivas e recuperação segura de contas — lacunas do relatório editorial.
+- [ ] Revisão humana especializada das novas lições e fontes de referência.
+- [ ] Validar exercícios em leitores de tela e dispositivos móveis reais.
+- [ ] Expandir avaliação e testes de regressão de progresso e acessibilidade.
+
 # Roadmap CyberQuest
 
 ## v2.4.0 — preparação de release estável
