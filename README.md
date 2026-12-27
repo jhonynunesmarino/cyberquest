@@ -1,5 +1,13 @@
 # CyberQuest
 
+## v2.1.0 — candidato
+- Duas unidades avançadas novas: Segurança em APIs e Forense Digital Básica Simulada.
+- Desafio semanal temático com calendário local e recompensa única por semana.
+- Relatório PDF gerado no próprio navegador, sem upload.
+- Renderização de dados dinâmicos migrada para createElement/textContent e carregamento sob demanda dos módulos avançados.
+- Consulte `docs/V2.1-IMPLEMENTACAO.md` para limites, compatibilidade e orçamentos de desempenho.
+
+
 ## v1.7.0 — concluída e validada
 - Revisão inteligente funcional: fila combina revisões vencidas e exercícios de lições com erros recentes, sem duplicatas; meta 5/10/20 salva localmente e validada no backup.
 - Sessão apresenta acertos e total revisado; concede no máximo 5 XP uma vez por dia.
