@@ -31,7 +31,7 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 - Avaliações e relatórios são locais, sem backend, sincronização ou ranking externo.
 
 ## Testes automatizados
-Execute `npm test` com Node.js (sem dependências externas). A suíte inclui testes da trilha, laboratórios v1.3, academia v1.4 e módulos v1.5.
+Execute `npm test` com Node.js (sem dependências externas). A suíte contém 28 testes cobrindo trilha, laboratórios v1.3, academia v1.4 e módulos v1.5.
 
 ## Segurança e limitações
 Todos os cenários são fictícios e defensivos. Não há exploração ou acesso a sistemas reais, backend, contas, sincronização, analytics, publicidade ativa, compras ou certificação. O progresso fica no dispositivo/navegador. A repetição espaçada é local e baseada em acertos/erros por exercício; não sincroniza entre dispositivos. A recuperação de vidas ocorre ao virar o dia local. O suporte PWA varia entre plataformas e versões. A revisão de acessibilidade/desempenho da v1.4 foi estática e cobriu foco visível, skip link, estados anunciados, movimento reduzido e breakpoints mobile; não substitui auditoria WCAG, axe/Lighthouse nem testes físicos em toda a frota Android. O placar é individual/local, não uma classificação entre jogadores. O código de certificado usa verificação local simples, não assinatura criptográfica, e não tem validade oficial.
