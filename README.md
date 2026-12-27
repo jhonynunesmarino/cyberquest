@@ -1,5 +1,10 @@
 # CyberQuest
 
+## v2.2.0-beta — candidato
+- Kit beta com roteiros Android/iOS, relato local, status e checklist.
+- Unidades mobile e privacidade avançada; prova iniciante cronometrada por área.
+- Meta semanal e lembrete local enquanto o app estiver aberto.
+
 ## v2.1.0 — candidato
 - Duas unidades avançadas novas: Segurança em APIs e Forense Digital Básica Simulada.
 - Desafio semanal temático com calendário local e recompensa única por semana.
@@ -33,7 +38,7 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 
 ## Recursos
 - PWA responsiva com manifest, service worker e cache offline versionado.
-- 15 unidades / 50 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
+- 17 unidades / 56 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
 - Exercícios com feedback explicativo, XP, níveis, sequência diária, vidas, gemas, revisão espaçada, estatísticas e conquistas.
 - Exportação/importação de progresso JSON com validação e compatibilidade com progresso anterior.
 - Laboratórios offline com terminal Linux fictício, investigações com timeline e desafios OWASP defensivos.
