@@ -27,6 +27,8 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 - Academia v1.4: simulador visual DNS/TCP/TLS/HTTP, SIEM offline com correlação e triagem, desafios OWASP em três etapas, temporadas e placar pessoal local.
 - Certificado interno com código verificável apenas no perfil local; não possui validade oficial nem assinatura digital.
 
+- Temporadas v1.4 preservam a pontuação registrada ao consultar o placar, inclusive em datas de teste controladas; a pontuação não pode ser repetida na mesma temporada.
+
 ## Testes automatizados
 Execute `npm test` com Node.js (sem dependências externas). A suíte contém 21 testes cobrindo trilha, laboratórios v1.3 e módulos v1.4.
 
