@@ -12,6 +12,11 @@
 - Auditoria estática de foco visível, contraste do rodapé, ARIA da meta diária, alvos de toque de 44 px e orçamento de tamanho dos arquivos.
 - Testes de caminhos relativos, manifest, cache, cenários, anti-farm e qualidade estrutural.
 
+- Preparação para GitHub Pages na raiz/subpasta com caminhos relativos e cache PWA v1.6.0; ativação manual documentada, sem alegar publicação.
+- Ficha Play Store pt-BR, política de privacidade e guia AdMob sem contas, SDK, IDs fictícios, anúncios ativos ou cobrança.
+- Seis casos defensivos simulados novos de phishing, ransomware, cloud, backup, privilégio e token de fornecedor, com recompensa única integrada ao laboratório.
+- Auditoria estática de foco visível, contraste, ARIA, alvos de toque de 44 px e tamanho de arquivos; testes ampliados.
+
 ## 1.5.0 — 2026-12-27
 - Trilhas avançadas, avaliação por competência, relatório local e correção de temporada UTC.
 
