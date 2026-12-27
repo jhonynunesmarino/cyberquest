@@ -1,3 +1,9 @@
+## 2.5.0 — 2026-12-27
+- 18 novas lições avançadas em threat intelligence defensiva, resposta a incidentes em nuvem, segurança de IA, IoT/OT, tecnologias assistivas e recuperação segura de contas.
+- Conteúdo baseado nas lacunas priorizadas no relatório editorial; cenários simulados, ações defensivas e orientações proporcionais.
+- IDs das lições existentes preservados: novas unidades foram adicionadas ao final do currículo.
+- Revisão especializada de conteúdo e validação em dispositivos reais continuam necessárias.
+
 # Changelog
 
 ## 2.4.0 — 2026-12-27
