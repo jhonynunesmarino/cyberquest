@@ -6,7 +6,7 @@
 - Ficha Play Store com título, descrições, palavras-chave, capturas e orientação de ícone.
 - AdMob placeholder sem SDK/IDs/anúncios; rewarded futuro opcional não essencial e intersticiais desativados.
 - Quatro cenários fictícios avançados de resposta a incidentes, explicações e recompensa anti-farm.
-- Testes automatizados e cache PWA atualizados.
+- Auditoria estrutural automatizada de todo o banco de perguntas (enunciados, explicações, opções e coerência de respostas).\n- Testes automatizados e cache PWA atualizados.
 
 ## 1.5.0 — 2026-12-27
 - Trilhas avançadas, avaliação por competência, relatório local e correção de temporada UTC.
