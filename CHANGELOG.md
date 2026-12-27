@@ -1,6 +1,12 @@
 # Changelog
 
 ## 1.4.0 — 2026-12-27
+- Validação rigorosa do estado de laboratório importado: tipos, limites, IDs conhecidos e coerência de XP/conquistas, preservando backups v1.2/v1.3.
+- Corrigido o estado de missão concluída para não exibir `undefined` como próximo objetivo.
+- Conquistas expandidas com descrição, barra de progresso e contagem visível.
+- Auditoria de teclado e acessibilidade: foco inicial/retorno, contenção de foco, Escape, estados ARIA e foco visível; revisão da paleta escura e movimento reduzido.
+- Evitada reconstrução da lista de unidades a cada resposta; inicialização lazy dos laboratórios mantida.
+- Três missões de terminal e dois desafios OWASP defensivos adicionados.
 - Simulador visual e offline do caminho DNS → TCP → TLS → HTTP, com etapas, direção dos pacotes e explicação das proteções por camada.
 - Centro SIEM com eventos fictícios, filtros por severidade/origem/usuário/texto, correlação e triagem orientada.
 - Desafios OWASP em três etapas: evidência, identificação da falha e correção defensiva.
