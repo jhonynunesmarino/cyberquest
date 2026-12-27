@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.0 — 2026-12-27
+- Migração dos caminhos dinâmicos de renderização para createElement/textContent/replaceChildren, incluindo currículo, exercícios, revisão, estatísticas, conquistas, laboratórios, SIEM/OWASP, trilhas e casos de incidente.
+- Adicionadas unidades de Segurança em APIs e Forense Digital Básica Simulada (seis lições novas).
+- Desafio semanal temático com calendário mensal local, conclusão persistida no dispositivo e recompensa semanal única.
+- Relatório de progresso em PDF gerado localmente no navegador, sem upload ou serviço externo.
+- Módulos de Academia 1.4/1.5, incidentes, compartilhamento e recursos v2.1 passam a carregar sob demanda; cache PWA atualizado para v2.1.0.
+- Testes anti-XSS, currículo, calendário, PDF, compatibilidade, lazy loading e orçamento de tamanho.
+- Sem backend, telemetria, sincronização ou dados enviados pelo relatório.
+
+
 ## 2.0.0-rc.1 — 2026-12-27
 - Revisão de segurança da importação JSON: limite de 1 MiB, limites de profundidade/nós/tamanho de string e bloqueio de chaves de protótipo e padrões HTML/script.
 - CSP inicial por meta tag, script-src self, bloqueio de objetos, restrições de base/formulários/conexões e política de referrer.
