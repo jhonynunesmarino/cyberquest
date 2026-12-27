@@ -1,21 +1,26 @@
 # Roadmap CyberQuest
 
 ## Entregue — v1.6.0
-- [x] Landing demonstrativa Grátis/Premium, FAQ e preços experimentais.
-- [x] Política de Privacidade e Termos em português, com campos do controlador.
-- [x] Ficha Play Store: metadados, descrição, palavras-chave, capturas e ícone.
-- [x] AdMob placeholder sem SDK/IDs/anúncios reais e limites conservadores.
-- [x] Quatro cenários avançados fictícios de resposta a incidentes.
-- [x] Auditoria estrutural automatizada do banco de perguntas e cache PWA atualizados.\n- [ ] Revisão pedagógica e factual independente por especialistas.
+- [x] Landing Grátis/Premium demonstrativa, FAQ e preço identificado como hipótese.
+- [x] Páginas legais de privacidade/termos e minuta detalhada de privacidade com campos do controlador.
+- [x] Ficha Play Store pt-BR com metadados honestos, classificação preliminar e checklist de assets/screenshots.
+- [x] Guia AdMob sem conta, SDK, IDs ou anúncios reais.
+- [x] GitHub Pages preparado para raiz e subpasta; ativação manual documentada e status não presumido.
+- [x] Quatro casos avançados do módulo v1.6 e seis cenários novos no laboratório de incidentes.
+- [x] Recompensa única dos cenários novos, allowlist e validação de progresso importado.
+- [x] Auditoria estática de foco, contraste selecionado, ARIA, alvos de toque de 44 px e tamanho dos arquivos.
+- [x] Testes de cenários, anti-farm, caminhos relativos, manifest, cache PWA e documentação.
+- [x] Auditoria estrutural automatizada do banco de perguntas.
 
 ## Antes do lançamento
-- [ ] Preencher dados do controlador e contato nas páginas legais.
-- [ ] Revisão jurídica LGPD/CDC e público-alvo.
-- [ ] Pesquisa com usuários para validar preço e disposição a pagar.
-- [ ] Google Play Billing com validação confiável antes de cobrar.
-- [ ] AdMob após consentimento, Data safety, política atualizada e testes.
-- [ ] Escolher TWA/Capacitor, assinatura, assetlinks e gerar AAB.
-- [ ] Testes Android físico, navegadores reais, leitores de tela e teste fechado.
-- [ ] Revisão independente do currículo e auditoria WCAG 2.2 AA.
+- [ ] Preencher identidade do controlador, contato e URL pública das páginas legais.
+- [ ] Revisão jurídica LGPD/CDC e avaliação de público-alvo.
+- [ ] Revisão pedagógica/factual independente do currículo por profissionais de segurança e educação.
+- [ ] Testes em navegadores reais, leitores de tela e dispositivos Android físicos.
+- [ ] Auditoria externa WCAG 2.2 AA e medição Lighthouse/Core Web Vitals em aparelhos de entrada.
+- [ ] Escolher TWA/Capacitor, configurar assinatura e Digital Asset Links se TWA, gerar e testar AAB.
+- [ ] Play Console: conta, formulário IARC, Segurança dos Dados, testes fechados e revisão de políticas.
+- [ ] AdMob somente após conta, elegibilidade, IDs reais, SDK, consentimento e documentos atualizados.
+- [ ] Google Play Billing com validação confiável antes de qualquer cobrança.
 
-Não prometer aprovação da loja, certificação profissional ou recursos não implementados.
+A ativação do GitHub Pages ainda depende da configuração manual em Settings → Pages. Não prometer aprovação da loja, certificação profissional, compatibilidade universal ou recursos que não estejam implementados.
