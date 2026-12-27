@@ -1,16 +1,46 @@
-# CyberQuest
+# CyberQuest — Academia Digital
 
-PWA educacional de cibersegurança em português. Conteúdo prático fictício e defensivo.
+PWA educativa em português para aprender cibersegurança por missões curtas, com conteúdo defensivo e simulações locais.
 
-## v1.6.0
-- Landing Grátis/Premium demonstrativa com FAQ e preço hipótese.
-- Política de Privacidade e Termos em páginas próprias (minutas que exigem preenchimento e revisão).
-- Ficha Play Store e roteiro de capturas.
-- AdMob placeholder sem IDs ou SDK.
-- Quatro cenários avançados de resposta a incidentes e testes anti-farm.
+## Executar localmente
+Sirva a raiz por HTTP (service workers não funcionam via `file://`):
+```bash
+python -m http.server 8080
+```
+Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 
-## Execução
-Sirva a pasta por HTTP local e abra index.html. Testes: npm test (Node.js 20+).
+## Recursos
+- PWA responsiva com manifest, service worker e cache offline versionado.
+- 13 unidades / 42 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
+- Exercícios com feedback explicativo, XP, níveis, sequência diária, vidas, gemas, revisão espaçada, estatísticas e conquistas.
+- Exportação/importação de progresso JSON com validação e compatibilidade com progresso anterior.
+- Laboratórios offline com terminal Linux fictício, investigações com timeline e desafios OWASP defensivos.
+- Academia v1.4: simulador DNS/TCP/TLS/HTTP, SIEM fictício, desafios OWASP, temporadas e certificado interno sem validade oficial.
+- Academia v1.5: trilhas avançadas de SOC, web, redes e Linux; avaliação por competência e relatório local exportável.
+- Oito cenários de resposta a incidentes, incluindo phishing, autenticação suspeita, transferência atípica, ransomware simulado, configuração cloud, integridade de backup, privilégio e token de fornecedor.
+- Recompensas de laboratório únicas por desafio; repetir uma resposta ou concluir novamente não gera XP adicional.
+- Foco visível, navegação por teclado, estados ARIA, movimento reduzido e alvos interativos com altura mínima de 44 px.
+- Progresso salvo localmente; sem conta, backend, sincronização, analytics, anúncios ativos ou pagamentos nesta versão.
 
-## Limites
-Sem backend, login, sincronização, checkout, Billing, AdMob ou anúncios reais. Preços são hipóteses, não ofertas. Certificado interno não é oficial. Política e termos exigem preenchimento/revisão. PWA não é AAB.
+## GitHub Pages
+Os caminhos do HTML, manifest e service worker são relativos à pasta do app, para suportar hospedagem na raiz e em subpasta. Para ativar manualmente, abra **Settings → Pages**, escolha **Deploy from a branch**, selecione `main` e `/(root)`, e salve. O GitHub mostrará o status e o endereço publicado.
+
+URL esperada para este repositório, **somente depois de ativar Pages**:
+`https://jhonynunesmarino.github.io/cyberquest/`
+
+A configuração não foi ativada por esta entrega; confirme o status em Settings → Pages antes de divulgar o link. O cache e o registro do service worker usam a base relativa do app, inclusive quando o repositório é servido em `/cyberquest/`.
+
+## Testes automatizados
+Execute `npm test` com Node.js 20 ou compatível, sem dependências externas. A suíte cobre currículo, progressão, laboratórios, cenários v1.6, anti-farm, temporadas em fusos distintos, manifest, caminhos relativos, cache PWA, acessibilidade estática e orçamento de tamanho dos arquivos. Testes estáticos não substituem teste manual em navegadores, Android ou leitores de tela reais.
+
+## Segurança, privacidade e limitações
+Todos os cenários são fictícios e defensivos. Nenhum comando ou caso acessa sistemas reais. O progresso fica em `localStorage`; limpar os dados do navegador pode apagá-lo. O service worker armazena arquivos do app para uso offline. O app não envia progresso para servidores nem implementa analytics, SDK de anúncios, compras ou contas. A hospedagem pode manter logs técnicos de acesso conforme as práticas do provedor.
+
+O espaço de anúncio é apenas placeholder visual: nenhum anúncio é carregado. Premium é demonstração local, sem assinatura ou cobrança. Consulte [docs/PRIVACIDADE.md](docs/PRIVACIDADE.md), [docs/ADMOB.md](docs/ADMOB.md) e [docs/PLAY-STORE.md](docs/PLAY-STORE.md) antes de qualquer publicação ou integração.
+
+A revisão de acessibilidade e desempenho desta versão é estática e automatizada; não equivale a auditoria WCAG completa, Lighthouse/Core Web Vitals ou testes com tecnologias assistivas e dispositivos físicos. Aprovação de loja, compatibilidade universal e receita não são garantidas.
+
+## Estrutura
+`index.html`, `styles.css`, `app.js`, `curriculum.js`, `progress.js`, `labs.js`, `v14.js`, `v15.js`, `manifest.webmanifest`, `service-worker.js`, `assets/`, `docs/`, `tests/`.
+
+Licença: ainda não definida. Defina uma licença antes de aceitar contribuições externas.
