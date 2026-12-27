@@ -24,6 +24,9 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 - Laboratórios offline: terminal Linux com sistema de arquivos fictício, investigações com timeline e desafios OWASP defensivos.
 - Missões verificáveis, XP de laboratório e conquistas próprias, com recompensa única para evitar farm.
 
+- Academia v1.4: simulador visual DNS/TCP/TLS/HTTP, SIEM offline com correlação e triagem, desafios OWASP em três etapas, temporadas e placar pessoal local.
+- Certificado interno com código verificável apenas no perfil local; não possui validade oficial nem assinatura digital.
+
 ## Testes automatizados
 Execute `npm test` com Node.js (sem dependências externas).
 
