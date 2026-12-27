@@ -1,4 +1,12 @@
-## v2.6.0-beta — laboratório e lançamento beta\n- [x] Centro de threat hunting com três cenários de telemetria fictícia e triagem contextual.\n- [x] Unidade avançada de APIs com BOLA, atribuição em massa, rate limiting e proteção de logs/segredos.\n- [x] Calendário de campanha beta de três semanas com Instagram, TikTok e YouTube.\n- [ ] Revisão humana especializada dos cenários e dos controles de API.\n- [ ] Testes com leitores de tela e dispositivos móveis reais.\n- [ ] Aprovação do Muse, validação do deploy e definição das datas/canais reais da campanha.\n\n## v2.5.0 — expansão avançada de conteúdo
+## v2.6.0-beta — laboratório e lançamento beta
+- [x] Centro de threat hunting com três cenários de telemetria fictícia e triagem contextual.
+- [x] Unidade avançada de APIs com BOLA, atribuição em massa, rate limiting e proteção de logs/segredos.
+- [x] Calendário de campanha beta de três semanas com Instagram, TikTok e YouTube.
+- [ ] Revisão humana especializada dos cenários e dos controles de API.
+- [ ] Testes com leitores de tela e dispositivos móveis reais.
+- [ ] Aprovação do Muse, validação do deploy e definição das datas/canais reais da campanha.
+
+## v2.5.0 — expansão avançada de conteúdo
 - [x] Threat intelligence: ciclo, avaliação de fontes e compartilhamento responsável.
 - [x] Resposta a incidentes em nuvem: triagem de identidade, preservação de logs, contenção e recuperação.
 - [x] Segurança de IA: prompt injection defensivo, privacidade e supervisão humana.
