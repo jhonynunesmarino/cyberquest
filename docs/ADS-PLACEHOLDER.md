@@ -1,0 +1,3 @@
+# AdMob — placeholder técnico
+
+Não integrado: sem SDK, IDs, consentimento, requisições ou anúncios reais. Intersticiais desativados, limite zero por sessão e proibidos durante lições, quizzes, avaliações, revisão, laboratórios, exportação ou acessibilidade. Rewarded desativado; se implementado, opt-in e somente por benefício não essencial, nunca currículo, nota ou XP de avaliação. Não solicitar anúncios ao abrir o app, mascarar anúncios ou incentivar cliques. Integrar apenas após cadastro real, IDs oficiais, consentimento aplicável, revisão do público-alvo, política/Data safety e testes. Premium sem anúncios só deve ser anunciado como ativo após Billing e entitlement confiáveis.
