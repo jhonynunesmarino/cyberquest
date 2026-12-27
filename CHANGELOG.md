@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.9.0 — 2026-12-27 (beta)
+- Versão beta no rodapé e workflow de publicação contínua do GitHub Pages para pushes em main, condicionado à configuração Pages → GitHub Actions.
+- Cartão de progresso PNG gerado no navegador via Canvas, sem upload; compartilhamento nativo e download alternativo.
+- Link de convite público informativo, sem rastreamento ou recompensas por indicação.
+- Indicador online/offline; cache PWA v1.9.0 inclui módulo v19.js. Fila adaptativa combina revisões vencidas e erros recentes.
+- Foco visível reforçado e auditoria automatizada de contraste WCAG para cores principais/secundárias.
+- Textos de divulgação para Instagram, TikTok, YouTube e roteiro em docs/marketing/.
+
+
 ## 1.7.0 — concluída e validada
 - Central de revisão inteligente combina itens SRS vencidos e exercícios de lições com erros recentes, deduplica a fila e respeita meta local de 5/10/20 itens.
 - Sessão curta apresenta resumo de acertos/itens e concede até 5 XP uma única vez por dia.
