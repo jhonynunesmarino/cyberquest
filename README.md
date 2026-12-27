@@ -13,12 +13,19 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 - PWA responsiva com manifest, service worker e cache offline básico.
 - 13 unidades / 39 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
 - Exercícios de múltipla escolha, verdadeiro/falso, ordenar etapas e completar conceito; cenários simulados de phishing, logs e resposta a incidentes.
-- Feedback explicativo, XP, nível, sequência diária, vidas, gemas, meta diária, revisão, estatísticas e conquistas.
+- Feedback explicativo, XP, nível, sequência diária, vidas, gemas, meta diária, revisão espaçada adaptativa, estatísticas e conquistas.
+- Fila por exercício com intervalos de 1, 3, 7, 14, 30 e 60 dias; erros antecipam a revisão para 10 minutos.
+- Exportação/importação de progresso JSON com validação e compatibilidade com dados da v1.1.
+- Cenários fictícios adicionais de QR phishing, correlação de logs e resposta a suspeita de exfiltração.
+- Foco visível, mensagens acessíveis e respeito à preferência por movimento reduzido.
 - Progresso salvo localmente via localStorage.
 - Tela Grátis/Premium com placeholders de anúncio e demonstração Premium sem cobrança.
 
+## Testes automatizados
+Execute `npm test` com Node.js (sem dependências externas).
+
 ## Segurança e limitações
-Todos os cenários são fictícios e defensivos. Não há exploração ou acesso a sistemas reais, backend, contas, sincronização, analytics, publicidade ativa, compras ou certificação. O progresso fica no dispositivo/navegador. A revisão de erros é manual e simples, não um algoritmo adaptativo completo de repetição espaçada. A recuperação de vidas ocorre ao virar o dia local. O suporte PWA varia entre plataformas e versões.
+Todos os cenários são fictícios e defensivos. Não há exploração ou acesso a sistemas reais, backend, contas, sincronização, analytics, publicidade ativa, compras ou certificação. O progresso fica no dispositivo/navegador. A repetição espaçada é local e baseada em acertos/erros por exercício; não sincroniza entre dispositivos. A recuperação de vidas ocorre ao virar o dia local. O suporte PWA varia entre plataformas e versões.
 
 ## Publicação
 Consulte [docs/PLAY-STORE.md](docs/PLAY-STORE.md) para hospedagem HTTPS, TWA/Capacitor, AAB, privacidade, ficha da loja, classificação, AdMob e Billing. A aprovação depende de testes e políticas externas e não é garantida.
