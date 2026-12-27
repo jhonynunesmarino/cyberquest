@@ -1,3 +1,10 @@
+# CyberQuest
+
+## v1.7.0 — profundidade e retenção
+- Cinco lições práticas: redes sociais, golpes PIX/bancários, trabalho remoto, backup/recuperação e IA/deepfakes.
+- Missões diárias/semanais anti-farm, desafio opcional de 60 segundos e mascote CyberSentinela.
+- Guia TWA: `docs/TWA-ANDROID.md`.
+
 # CyberQuest — Academia Digital
 
 PWA educativa em português para aprender cibersegurança por missões curtas, com conteúdo defensivo e simulações locais.
