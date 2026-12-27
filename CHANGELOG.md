@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.0 — 2026-12-27
+- Trilhas práticas avançadas de SOC, segurança web, redes e hardening Linux, com etapas ordenadas e recompensa única.
+- Avaliação de competências independente em quatro áreas; cada questão considera a resposta mais recente, sem farm de pontuação.
+- Relatório local de evolução com XP, lições, laboratórios, trilhas, competências e recomendações; prévia e exportação JSON.
+- Interface mobile responsiva, estados acessíveis, sem backend ou comparação fictícia entre alunos.
+- Engine `v15.js` e cache PWA versionado para uso offline.
+
+
 ## 1.4.0 — 2026-12-27
 - Simulador visual e offline do caminho DNS → TCP → TLS → HTTP, com etapas, direção dos pacotes e explicação das proteções por camada.
 - Centro SIEM com eventos fictícios, filtros por severidade/origem/usuário/texto, correlação e triagem orientada.
