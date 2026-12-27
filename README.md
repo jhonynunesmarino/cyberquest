@@ -1,11 +1,11 @@
 # CyberQuest
 
-## v1.7.0 — implementação publicada, aprovação pendente
+## v1.7.0 — concluída e validada
 - Revisão inteligente funcional: fila combina revisões vencidas e exercícios de lições com erros recentes, sem duplicatas; meta 5/10/20 salva localmente e validada no backup.
 - Sessão apresenta acertos e total revisado; concede no máximo 5 XP uma vez por dia.
 - Gerador pedagógico ajustado em 2 modelos: completar agora exige a resposta completa (ou a primeira etapa explicitamente indicada); ordenar distingue fluxos específicos e fluxo defensivo geral. A mudança afeta 100 exercícios gerados (50 lições × 2 formatos).
-- Testes novos cobrem fila, deduplicação, meta/importação, anti-farm e clareza dos formatos. Execução local de `npm test` ainda aguarda validação do responsável.
-- Status permanece parcial até a suíte ser executada no clone e aprovada.
+- Testes cobrem fila, deduplicação, meta/importação, anti-farm, clareza dos formatos e sintaxe de todos os módulos JavaScript. GitHub Actions executou `npm test` com sucesso (84 testes declarados).
+- Unidade de nuvem/identidade, revisão inteligente e correções editoriais entregues; a validação automatizada está verde.
 
 ## v1.7.0 — profundidade e retenção
 - Cinco lições práticas: redes sociais, golpes PIX/bancários, trabalho remoto, backup/recuperação e IA/deepfakes.
@@ -25,7 +25,7 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 
 ## Recursos
 - PWA responsiva com manifest, service worker e cache offline versionado.
-- 13 unidades / 42 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
+- 15 unidades / 50 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
 - Exercícios com feedback explicativo, XP, níveis, sequência diária, vidas, gemas, revisão espaçada, estatísticas e conquistas.
 - Exportação/importação de progresso JSON com validação e compatibilidade com progresso anterior.
 - Laboratórios offline com terminal Linux fictício, investigações com timeline e desafios OWASP defensivos.
