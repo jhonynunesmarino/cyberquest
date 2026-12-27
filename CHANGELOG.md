@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.7.0 — 2026-12-27
+- Unidade nova de identidade e acesso em nuvem, com quatro lições e exercícios em quatro formatos sobre MFA, menor privilégio, logs e credenciais.
+- Revisão inteligente combina itens vencidos e erros recentes em sessões de até cinco questões, com meta diária configurável.
+- Auditoria automatizada ampliada para explicações, alternativas e coerência de respostas; documentação de revisão pedagógica atualizada.
+- Cache PWA versionado v1.7.0 e módulo de revisão no precache; foco visível reforçado.
+
+
 ## 1.6.0 — 2026-12-27
 - Landing Grátis/Premium demonstrativa com FAQ e preço explicitamente hipotético; checkout, Billing e cobrança continuam inativos.
 - Páginas legais de privacidade/termos e documentação adicional em `docs/PRIVACIDADE.md`, com campos do controlador e contato a preencher.
