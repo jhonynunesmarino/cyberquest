@@ -1,21 +1,67 @@
-# Ficha da loja e preparação comercial — v1.6.0
+# Ficha de preparação — Google Play Store
 
-Título: **CyberQuest: Cibersegurança** (28/30).
-Descrição curta (72/80): **Aprenda cibersegurança com missões, quizzes e simulações defensivas.**
-Categoria sugerida: Educação.
-Descrição longa: Aprenda fundamentos de cibersegurança em português com atividades curtas, exercícios explicados e ambientes simulados. Estude segurança da informação, senhas, MFA, phishing, privacidade e redes. Pratique em terminal Linux fictício, SIEM de demonstração, desafios OWASP conceituais e resposta a incidentes. Desenvolva trilhas de SOC, redes, hardening e segurança web. Acompanhe evolução e exporte relatório local. Progresso armazenado no dispositivo. Sem conta, sincronização, compra ou anúncio real nesta versão. Laboratórios usam dados fictícios e são defensivos; não é antivírus, ferramenta de ataque ou certificação profissional.
+**Estado:** rascunho editorial para v1.6.0. Não é uma publicação nem garante aprovação. A PWA ainda precisa de empacotamento Android (TWA ou Capacitor), testes reais, conta de desenvolvedor e revisão das políticas vigentes.
 
-Palavras-chave editoriais: cibersegurança, segurança digital, phishing, redes, Linux, SOC, SIEM, resposta a incidentes, privacidade, segurança web. Usar naturalmente, sem repetição artificial.
+## Ficha da loja (pt-BR)
 
-Capturas: (1) trilha e progresso; (2) exercício e feedback; (3) terminal simulado; (4) SIEM sintético; (5) trilhas avançadas; (6) incidente fictício; (7) relatório local; (8) planos com aviso de que anúncios/compras não estão ativos. Capturar build real, sem dados pessoais, mockups enganosos ou depoimentos inventados. Ícone: assets/icon-512.png e assets/icon.svg; validar safe zone, contraste e legibilidade.
+- **Título sugerido:** CyberQuest — Academia Digital
+- **Nome curto:** CyberQuest
+- **Descrição curta:** Aprenda cibersegurança com missões e simulações defensivas em português.
+- **Categoria sugerida:** Educação.
+- **Classificação indicativa preliminar:** provavelmente 3+ / conteúdo geral, sujeita ao questionário IARC oficial. Não declarar classificação final antes do resultado do Play Console.
+- **Público:** pessoas interessadas em fundamentos de cibersegurança; definir faixa etária e público-alvo no Console conforme o produto final.
+- **Preço:** gratuito na versão atual. Premium é apenas demonstração local, sem cobrança ou assinatura.
+- **Site esperado após ativação do Pages:** https://jhonynunesmarino.github.io/cyberquest/ (não afirmar que está ativo sem conferir Settings → Pages).
+- **Contato do desenvolvedor:** [PREENCHER NOME/RAZÃO SOCIAL E E-MAIL DE SUPORTE].
 
-## Preço sugerido — não é oferta
-Grátis com anúncios futuros; Premium sem anúncios: R$ 9,90/mês ou R$ 79,90/ano (hipótese, equivalente a R$ 6,66/mês). Benchmark público em 27/12/2026: SecDay Labs Pro R$ 59,90/mês ou R$ 597/ano; Layer One Academy Plus R$ 490/ano e Pro R$ 1.290/ano. Escopo, instrutores, suporte e profundidade diferem; não são comparáveis diretos. Validar disposição a pagar e custos. Não há checkout ou assinatura ativa.
+### Descrição longa sugerida
 
-## Placeholder AdMob
-Sem SDK, IDs, consentimento ou anúncios servidos. Rewarded futuro somente opt-in para benefício não essencial; nunca currículo, notas ou XP de avaliação. Intersticiais desativados (limite zero), nunca em lições, avaliações, revisão, laboratórios ou acessibilidade. Não anunciar automaticamente nem incentivar cliques. Integrar apenas com conta real, IDs oficiais, consentimento, política/Data safety e testes.
+Conheça a CyberQuest, uma academia digital para aprender fundamentos de cibersegurança em português, com lições curtas, exercícios e laboratórios simulados.
 
-## Privacidade e publicação
-privacy.html e terms.html são minutas; preencher controlador, e-mail e endereço/canal e obter revisão jurídica LGPD/CDC. Publicar em HTTPS público sem login e linkar na ficha e app. Este projeto é PWA, não AAB. Escolher TWA/Capacitor, assinatura, assetlinks se TWA, gerar AAB, testar aparelhos reais, preencher Data safety e executar teste fechado. Billing não implementado; não cobrar antes de validação confiável. Aprovação não garantida.
+**Aprenda conceitos essenciais**
+- Confidencialidade, integridade e disponibilidade.
+- Senhas, autenticação multifator e boas práticas de contas.
+- Reconhecimento e tratamento defensivo de phishing.
+- Redes, Linux, criptografia e segurança de aplicações.
+- Logs, triagem de alertas e resposta a incidentes.
+- Noções de nuvem, privacidade e LGPD.
 
-Fontes oficiais: https://support.google.com/googleplay/android-developer/answer/9898842 ; https://support.google.com/googleplay/android-developer/answer/9859152 ; https://support.google.com/googleplay/android-developer/answer/9859455
+**Pratique em ambientes fictícios**
+- Terminal Linux simulado com comandos limitados e arquivos inventados.
+- Análise de eventos e linhas do tempo de incidentes.
+- Casos de phishing, autenticação, ransomware simulado, armazenamento cloud, backups e privilégios.
+- Desafios conceituais de segurança web com foco em prevenção e correção.
+
+A evolução é registrada localmente no navegador/dispositivo. A versão atual não oferece conta, sincronização, suporte profissional, certificação oficial ou proteção antivírus. Não há anúncios servidos nem compras implementadas.
+
+### Checklist de recursos gráficos e screenshots
+
+- [ ] Ícone de alta resolução: PNG 512 × 512 px, conforme especificação atual do Play Console.
+- [ ] Imagem de destaque (feature graphic): 1024 × 500 px.
+- [ ] Pelo menos duas capturas reais de telefone, sem mockup enganoso, mostrando tela inicial e lição/laboratório.
+- [ ] Capturas adicionais de tablet, se declarar suporte otimizado para tablets.
+- [ ] Mostrar trilhas avançadas, relatório local e casos simulados.
+- [ ] Verificar legibilidade e remover dados pessoais/de teste.
+- [ ] Vídeo promocional opcional, somente se representar a versão publicada.
+- [ ] Confirmar formatos, dimensões e limites atuais no Play Console.
+
+## Preparação Android
+
+1. Escolher TWA (Bubblewrap) ou Capacitor; não misturar abordagens sem necessidade.
+2. Definir package name, versão, assinatura e domínio HTTPS.
+3. Para TWA, configurar Digital Asset Links em `/.well-known/assetlinks.json` e validar certificado.
+4. Gerar AAB em ambiente Android e manter keystore/segredos fora do Git.
+5. Testar instalação, atualização, navegação, offline, links externos, telas pequenas, acessibilidade e desempenho.
+6. Fazer teste interno/fechado antes de solicitar produção.
+
+## Declarações e revisão antes do envio
+
+- [ ] Política de privacidade publicada em URL acessível e revisada juridicamente.
+- [ ] Formulário de Segurança dos Dados preenchido conforme a versão final e SDKs integrados.
+- [ ] Questionário IARC respondido no Play Console; usar o resultado atribuído.
+- [ ] Público-alvo, conteúdo, anúncios e acesso declarados corretamente.
+- [ ] Direitos sobre marca, ícones, textos e imagens verificados.
+- [ ] Informações de suporte, contato e site preenchidas.
+- [ ] Testes de estabilidade, acessibilidade, segurança e desempenho documentados.
+
+**Não prometer** certificação reconhecida, proteção contra ataques, monitoramento em tempo real, sincronização, anúncios ou pagamentos enquanto esses recursos não existirem. A aprovação depende do Google e das políticas vigentes.

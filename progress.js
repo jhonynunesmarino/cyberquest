@@ -1,6 +1,6 @@
 (function(root){'use strict';const DAY=86400000,I=[1,3,7,14,30,60];
 const LAB_MISSIONS={'terminal-orientacao':3,'terminal-investigacao':3,'terminal-permissoes':3,'terminal-rede':3,'terminal-integridade':3,'terminal-auditoria':3};
-const LAB_INCIDENTS=['incident-auth','incident-data'];
+const LAB_INCIDENTS=['incident-auth','incident-data','incident-phishing','incident-ransomware','incident-cloud','incident-backup','incident-privilege','incident-vendor-token'];
 const OWASP_IDS=['owasp-sqli','owasp-xss','owasp-access','owasp-csrf','owasp-config'];
 const LAB_AWARDS=new Set([...Object.keys(LAB_MISSIONS),...LAB_INCIDENTS,...OWASP_IDS]);
 const LAB_ACHIEVEMENTS=new Set(['lab-terminal','lab-incident','lab-owasp']);
