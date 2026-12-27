@@ -1,5 +1,19 @@
 # Roadmap CyberQuest
 
+## Candidato — v2.0.0-rc.1
+- [x] Endurecer importação JSON contra payloads com HTML/script e chaves de protótipo.
+- [x] CSP inicial e documentação dos limites de headers no GitHub Pages.
+- [x] Ampliar testes estáticos automatizados de acessibilidade.
+- [x] Checklist de lançamento, release notes e página pública de novidades.
+- [x] Textos Play Store e mockups-fonte HTML/SVG claramente identificados como conceito.
+- [x] Cenários honestos de monetização e estimativa de custos.
+- [ ] Auditoria externa/pentest e revisão manual de todos os sinks DOM.
+- [ ] TalkBack, teclado, zoom e aparelhos Android reais.
+- [ ] Preencher dados legais/suporte e concluir revisão LGPD/Play policies.
+- [ ] Capturas reais, empacotamento Android, AAB assinado e testes fechados.
+- [ ] Aprovação final do Muse antes de tag estável 2.0.0.
+
+
 ## Em beta — v1.9.0
 - [x] Versão no rodapé e workflow automatizado do Pages.
 - [x] Cartão PNG local e convite por link.
