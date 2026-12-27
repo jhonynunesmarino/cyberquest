@@ -11,8 +11,8 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 
 ## Recursos
 - PWA responsiva com manifest, service worker e cache offline versionado.
-- 13 unidades / 42 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
-- Exercícios com feedback explicativo, XP, níveis, sequência diária, vidas, gemas, revisão espaçada, estatísticas e conquistas.
+- 14 unidades / 46 lições sobre fundamentos CIA, senhas/MFA, phishing, redes, Linux, criptografia, OWASP, malware, logs/SIEM, incidentes, nuvem, LGPD e carreira.
+- Exercícios em quatro formatos com feedback explicativo, XP, níveis, sequência diária, vidas, gemas, revisão espaçada e modo Revisão Inteligente (itens vencidos + erros recentes, meta diária configurável), estatísticas e conquistas.
 - Exportação/importação de progresso JSON com validação e compatibilidade com progresso anterior.
 - Laboratórios offline com terminal Linux fictício, investigações com timeline e desafios OWASP defensivos.
 - Academia v1.4: simulador DNS/TCP/TLS/HTTP, SIEM fictício, desafios OWASP, temporadas e certificado interno sem validade oficial.
@@ -21,6 +21,8 @@ Acesse http://localhost:8080. Para instalação PWA, use HTTPS ou localhost.
 - Recompensas de laboratório únicas por desafio; repetir uma resposta ou concluir novamente não gera XP adicional.
 - Foco visível, navegação por teclado, estados ARIA, movimento reduzido e alvos interativos com altura mínima de 44 px.
 - Progresso salvo localmente; sem conta, backend, sincronização, analytics, anúncios ativos ou pagamentos nesta versão.
+
+- Unidade nova de identidade e acesso em nuvem: MFA, menor privilégio, logs de acesso e ciclo de vida de credenciais.
 
 ## GitHub Pages
 Os caminhos do HTML, manifest e service worker são relativos à pasta do app, para suportar hospedagem na raiz e em subpasta. Para ativar manualmente, abra **Settings → Pages**, escolha **Deploy from a branch**, selecione `main` e `/(root)`, e salve. O GitHub mostrará o status e o endereço publicado.
