@@ -1,7 +1,7 @@
 # Relatório de qualidade editorial — v2.5.0
 
 ## Cobertura identificada
-O currículo documentado cobre fundamentos CIA, senhas/MFA, phishing e engenharia social, redes, Linux, criptografia, segurança web/OWASP, malware e defesa, logs/SIEM, resposta a incidentes, nuvem/identidade, carreira, APIs, forense digital simulada, segurança mobile Android/iOS e privacidade avançada. Contagem anterior: 17 unidades e 56 lições. Com a expansão v2.5: 23 unidades e 74 lições (18 lições novas).
+O currículo documentado cobre fundamentos CIA, senhas/MFA, phishing e engenharia social, redes, Linux, criptografia, segurança web/OWASP, malware e defesa, logs/SIEM, resposta a incidentes, nuvem/identidade, carreira, APIs, forense digital simulada, segurança mobile Android/iOS e privacidade avançada. Contagem anterior: 19 unidades e 62 lições. Com a expansão v2.5: 25 unidades e 80 lições (18 lições novas).
 
 ## Lacunas priorizadas
 | Prioridade | Lacuna | Ação recomendada |
