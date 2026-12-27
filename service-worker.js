@@ -1,6 +1,6 @@
-const CACHE='cyberquest-shell-v1.7.0';
+const CACHE='cyberquest-shell-v1.8.0';
 const BASE=new URL('./',self.location.href);
-const ASSETS=['./','./index.html','./styles.css','./app.js','./curriculum.js','./progress.js','./labs.js','./v14.js','./v15.js','./v16.js','./v17.js','./assets/mascot-guide.svg','./manifest.webmanifest','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png'].map(path=>new URL(path,BASE).href);
+const ASSETS=['./','./index.html','./styles.css','./app.js','./curriculum.js','./progress.js','./labs.js','./v14.js','./v15.js','./v16.js','./v17.js','./v18.js','./assets/mascot-guide.svg','./manifest.webmanifest','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png'].map(path=>new URL(path,BASE).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{
