@@ -6,7 +6,7 @@
 - [x] Ficha Play Store: metadados, descrição, palavras-chave, capturas e ícone.
 - [x] AdMob placeholder sem SDK/IDs/anúncios reais e limites conservadores.
 - [x] Quatro cenários avançados fictícios de resposta a incidentes.
-- [x] Testes e cache PWA atualizados.
+- [x] Auditoria estrutural automatizada do banco de perguntas e cache PWA atualizados.\n- [ ] Revisão pedagógica e factual independente por especialistas.
 
 ## Antes do lançamento
 - [ ] Preencher dados do controlador e contato nas páginas legais.
