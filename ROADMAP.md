@@ -39,6 +39,15 @@
 - [ ] AdMob somente após análise de privacidade, consentimento e políticas.
 - [ ] Telemetria mínima, transparente e opt-in.
 
+## Entregue — v1.4.0
+- [x] Simulador de pacotes DNS, TCP, TLS e HTTP com explicação de proteções.
+- [x] SIEM fictício com filtros, correlação de eventos e triagem de alertas.
+- [x] OWASP multi-etapas: evidência, falha e correção.
+- [x] Temporadas trimestrais e placar pessoal local sem jogadores inventados.
+- [x] Certificado interno com verificação local e aviso de não validade oficial.
+- [x] Revisão estática de acessibilidade, experiência mobile e cache offline.
+- [x] Testes automatizados de novos módulos e compatibilidade v1.3.
+
 ## Publicação
 - [ ] Revisão jurídica da política de privacidade e termos.
 - [ ] Ficha, classificação, declarações e testes Play Console.
